@@ -41,8 +41,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .hero p{color:var(--soft);font-size:17px;max-width:30em}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 .vis{position:relative}
-.blob{position:relative;aspect-ratio:1/1;border-radius:40% 60% 55% 45%/50% 45% 55% 50%;background:linear-gradient(135deg,var(--lav-l),#d8d2ff 45%,var(--mint));overflow:hidden}
-.blob svg{position:absolute;inset:0;width:100%;height:100%}
+.blob{position:relative;aspect-ratio:1/1;border-radius:40% 60% 55% 45%/50% 45% 55% 50%;background:var(--lav-l);overflow:hidden}
+.blob img,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.blob img{object-position:50% 30%}
+.blob::after{content:"";position:absolute;inset:14px;border-radius:inherit;border:1px solid rgba(255,255,255,.8);pointer-events:none}
+.ph{position:relative;overflow:hidden;background:var(--lav-l)}
 .float{position:absolute;background:var(--paper);border-radius:16px;padding:10px 14px;font-size:14px;box-shadow:0 14px 30px -16px rgba(31,29,54,.45)}
 .float b{display:block;font-size:16px}
 .f1{left:-2%;top:8%}.f2{right:-2%;bottom:8%}
@@ -51,8 +54,28 @@ section{padding:68px 0}
 .sec-h h2{font-size:clamp(26px,3.2vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.3}
 .sec-h p{color:var(--soft);margin-top:8px}
 .classes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.cls{background:var(--paper);border-radius:var(--r);padding:26px;border:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.cls .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:22px;font-weight:800}
+.cls{background:var(--paper);border-radius:var(--r);padding:0 0 24px;border:1px solid var(--line);display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.cls>:not(.ph){margin:0 24px}
+.cls .ph{aspect-ratio:16/10;margin-bottom:10px}
+.cls .n{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.92);border-radius:10px;padding:3px 10px;font-size:13px;font-weight:800;color:var(--lav-d)}
+/* coach */
+.coach{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:32px;padding:28px}
+.coach .ph{aspect-ratio:4/5;border-radius:24px}
+.coach .ph img{object-position:40% 30%}
+.coach .q{font-size:clamp(20px,2.2vw,27px);font-weight:700;line-height:1.55;letter-spacing:-.02em}
+.coach .who{margin-top:14px;color:var(--soft);font-size:15px}
+.coach .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.coach .tags span{background:var(--lav-l);color:var(--lav-d);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:700}
+.coach .room{aspect-ratio:16/7;border-radius:18px;margin-top:22px}
+/* insta */
+.ig-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.ig-h b{font-size:18px}.ig-h span{color:var(--soft);font-size:14px}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.ig a{position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:12px;display:block;background:var(--lav-l)}
+.ig img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+@media (hover:hover) and (pointer:fine){.ig a:hover img{transform:scale(1.05)}}
+.biz{display:grid;gap:4px;line-height:1.7}
+.biz.r{text-align:right}@media (max-width:600px){.biz.r{text-align:left}}.biz b{color:var(--ink)}
 .cls h3{font-size:20px}
 .cls p{color:var(--soft);font-size:15px;flex:1}
 .cls .meta{display:flex;gap:6px;flex-wrap:wrap}
@@ -96,7 +119,7 @@ details p{color:var(--soft);margin-top:10px;font-size:15px}
 .where b{display:block;font-size:13px;color:var(--lav-d);letter-spacing:.08em;margin-bottom:6px}
 .where .btn{margin-top:12px}
 footer{padding:30px 0 calc(90px + env(safe-area-inset-bottom));font-size:13px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:end;border-top:1px solid var(--line);padding-top:20px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
 .bar .btn{flex:1;padding:12px 8px}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;width:max-content;max-width:calc(100% - 32px);text-align:center}
@@ -105,17 +128,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  .hero{padding:24px 0 32px}.hero .wrap{grid-template-columns:1.4fr 1fr;gap:24px}.hero h1{font-size:34px;margin:10px 0}
  section{padding:44px 0}nav .wrap{height:48px}.trial{padding:28px}
 }
-@media (max-width:900px){.classes{grid-template-columns:1fr 1fr}.classes .cls:last-child{grid-column:1/-1}.where{grid-template-columns:1fr 1fr}.where div:last-child{grid-column:1/-1}.trial{grid-template-columns:1fr;gap:24px;padding:32px}}
+@media (max-width:900px){.classes{grid-template-columns:1fr 1fr}.classes .cls:last-child{grid-column:1/-1}.where{grid-template-columns:1fr 1fr}.where div:last-child{grid-column:1/-1}.trial{grid-template-columns:1fr;gap:24px;padding:32px}.coach{gap:28px}}
 @media (max-width:760px){
  .links{display:none}nav .btn{display:none}
  .hero{padding:26px 0 36px}.hero .wrap{grid-template-columns:1.25fr 1fr;gap:16px}.hero h1{font-size:31px}
  .bar{display:flex}
+ .coach{grid-template-columns:1fr;padding:18px}.coach .ph{aspect-ratio:16/11}.ig{grid-template-columns:repeat(3,1fr)}
  .f1{left:0;top:2%}.f2{right:0;bottom:2%}.float{padding:7px 10px;font-size:12px}.float b{font-size:14px}
 }
 @media (max-width:600px){
  section{padding:46px 0}
  .hero{padding:18px 0 28px}.hero .wrap{grid-template-columns:1fr}.hero h1{font-size:29px;margin:12px 0}
- .blob{aspect-ratio:16/8;border-radius:28px}
+ .vis{order:-1}.blob{aspect-ratio:16/10;border-radius:28px}.blob::after{inset:8px}.blob img{object-position:50% 40%}
  .classes,.where{grid-template-columns:1fr}
  .trial{padding:24px 18px;border-radius:24px}
 }
@@ -125,7 +149,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <div class="demo">견본 페이지 · 실제 스튜디오가 아니에요. 이름·가격·주소는 모두 예시입니다.</div>
 <nav><div class="wrap">
  <a class="logo" href="#top"><i></i>숨 필라테스</a>
- <div class="links"><a href="#classes">수업</a><a href="#schedule">시간표</a><a href="#trial">체험 신청</a><a href="#faq">자주 묻는 것</a></div>
+ <div class="links"><a href="#classes">수업</a><a href="#coach">강사</a><a href="#schedule">시간표</a><a href="#trial">체험 신청</a><a href="#faq">자주 묻는 것</a></div>
  <a class="btn btn-main btn-sm" href="#trial">체험 신청</a>
 </div></nav>
 
@@ -136,17 +160,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <p>한 반에 최대 4명. 처음 오시는 날은 몸 상태부터 보고, 할 수 있는 동작만 합니다.</p>
   <div class="cta"><a class="btn btn-main" href="#trial">첫 체험 신청하기</a><a class="btn btn-soft" href="#schedule">시간표 보기</a></div>
  </div>
- <div class="vis" aria-hidden="true"><div class="blob">
-  <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
-   <ellipse cx="200" cy="318" rx="150" ry="14" fill="#1f1d36" opacity=".08"/>
-   <rect x="70" y="300" width="260" height="14" rx="7" fill="#7c6ff0"/>
-   <circle cx="250" cy="170" r="22" fill="#1f1d36"/>
-   <path d="M238 192 L190 250 L120 300" stroke="#1f1d36" stroke-width="22" stroke-linecap="round" fill="none"/>
-   <path d="M214 222 L270 252" stroke="#1f1d36" stroke-width="14" stroke-linecap="round"/>
-   <path d="M190 250 L262 296" stroke="#1f1d36" stroke-width="18" stroke-linecap="round"/>
-   <path d="M120 300 L96 240" stroke="#1f1d36" stroke-width="16" stroke-linecap="round"/>
-   <circle cx="320" cy="90" r="26" fill="#fff" opacity=".6"/>
-  </svg></div>
+ <div class="vis"><div class="blob"><img src="img/pilates-hero.jpg" width="1066" height="1600" alt="리포머 위에서 스트레칭하는 회원" fetchpriority="high"></div>
   <div class="float f1"><b>최대 4명</b>소그룹</div>
   <div class="float f2"><b>체험 1회 2만 원</b>등록하면 빼 드려요</div>
  </div>
@@ -155,9 +169,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <section id="classes"><div class="wrap">
  <div class="sec-h"><h2>나한테 맞는 수업</h2><p>처음이면 개인 수업 2~3번 뒤 그룹으로 옮기는 분이 많아요.</p></div>
  <div class="classes">
-  <div class="cls"><div class="ico" style="background:var(--peach)">1</div><h3>1:1 개인 수업</h3><p>자세 교정, 허리·목 불편한 분. 몸에 맞춰 순서를 짜요.</p><div class="meta"><span>50분</span><span>기구</span></div><div class="won">70,000원 <small>/ 1회</small></div></div>
-  <div class="cls"><div class="ico" style="background:var(--mint)">2</div><h3>2:1 듀엣 수업</h3><p>친구·가족과 같이. 개인 수업처럼 꼼꼼하게, 값은 반.</p><div class="meta"><span>50분</span><span>기구</span></div><div class="won">45,000원 <small>/ 1인 1회</small></div></div>
-  <div class="cls"><div class="ico" style="background:var(--lav-l);color:var(--lav-d)">4</div><h3>소그룹 수업</h3><p>최대 4명. 꾸준히 다니기 좋은 값으로 주 2회 권해요.</p><div class="meta"><span>50분</span><span>기구·매트</span></div><div class="won">220,000원 <small>/ 8회</small></div></div>
+  <div class="cls"><div class="ph"><img src="img/pilates-reformer.jpg" width="1066" height="1600" alt="리포머 기구 1:1 수업" loading="lazy" style="object-position:55% 58%"><span class="n">1:1</span></div><h3>1:1 개인 수업</h3><p>자세 교정, 허리·목 불편한 분. 몸에 맞춰 순서를 짜요.</p><div class="meta"><span>50분</span><span>기구</span></div><div class="won">70,000원 <small>/ 1회</small></div></div>
+  <div class="cls"><div class="ph"><img src="img/pilates-ring.jpg" width="1067" height="1600" alt="링을 쓰는 소도구 수업" loading="lazy" style="object-position:50% 40%"><span class="n">2:1</span></div><h3>2:1 듀엣 수업</h3><p>친구·가족과 같이. 개인 수업처럼 꼼꼼하게, 값은 반.</p><div class="meta"><span>50분</span><span>기구</span></div><div class="won">45,000원 <small>/ 1인 1회</small></div></div>
+  <div class="cls"><div class="ph"><img src="img/pilates-studio.jpg" width="1066" height="1600" alt="기구가 놓인 밝은 스튜디오" loading="lazy" style="object-position:50% 60%"><span class="n">최대 4명</span></div><h3>소그룹 수업</h3><p>최대 4명. 꾸준히 다니기 좋은 값으로 주 2회 권해요.</p><div class="meta"><span>50분</span><span>기구·매트</span></div><div class="won">220,000원 <small>/ 8회</small></div></div>
+ </div>
+</div></section>
+
+<section id="coach" style="padding-top:0"><div class="wrap">
+ <div class="coach">
+  <div class="ph"><img src="img/pilates-coach.jpg" width="1000" height="1500" alt="리포머 옆에 앉은 강사(예시)" loading="lazy"></div>
+  <div>
+   <p class="q">"잘하는 동작보다 아프지 않은 동작부터 해요. 몸이 먼저 편해져야 오래 다니시더라고요."</p>
+   <p class="who">대표 강사 · 자격·경력은 실제 제작 때 원장님 정보로 채워요</p>
+   <div class="tags"><span>자세 교정</span><span>산전·산후</span><span>운동 처음</span></div>
+  </div>
  </div>
 </div></section>
 
@@ -210,13 +235,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  </div>
 </div></section>
 
+<section style="padding-top:0"><div class="wrap">
+ <div class="ig-h"><div><b>인스타그램 @soom.pilates</b> <span>· 수업 모습과 빈자리 소식</span></div><a class="btn btn-soft btn-sm demo-link" href="#" data-what="인스타그램">인스타 보기</a></div>
+ <div class="ig"><a class="demo-link" href="#" data-what="인스타그램"><img src="img/pilates-hero.jpg" alt="리포머 스트레칭" loading="lazy" style="object-position:50% 35%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/pilates-ring.jpg" alt="링 수업" loading="lazy" style="object-position:50% 45%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/pilates-studio.jpg" alt="스튜디오" loading="lazy" style="object-position:50% 70%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/pilates-reformer.jpg" alt="리포머 수업" loading="lazy" style="object-position:50% 50%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/pilates-coach.jpg" alt="강사" loading="lazy" style="object-position:40% 25%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/pilates-hero.jpg" alt="기구 수업" loading="lazy" style="object-position:50% 80%"></a></div>
+</div></section>
+
 <section style="padding-top:0"><div class="wrap where">
  <div><b>위치</b>예시시 예시구 예시대로 56, 3층<br>예시역 2번 출구 걸어서 3분<br><a class="btn btn-soft btn-sm demo-link" href="#" data-what="네이버 지도">네이버 지도 열기</a></div>
  <div><b>운영 시간</b>평일 07:00 – 22:00<br>토요일 09:00 – 14:00 · 일요일 쉼</div>
  <div><b>주차</b>건물 지하 주차장, 수업 시간 동안 무료</div>
 </div></section>
 
-<footer><div class="wrap"><span>숨 필라테스 (견본) · 대표 예시</span><span>원페이지 제작 견본 3 / 3</span></div></footer>
+<footer><div class="wrap"><div class="biz"><b>숨 필라테스 (견본)</b><span>대표 이예시(예시) · 사업자등록번호 000-00-00000(예시)</span><span>예시시 예시구 예시대로 56, 3층 · 010-0000-0000</span></div><div class="biz r"><span>원페이지 제작 견본 3 / 3</span><span>Photo: Unsplash</span></div></div></footer>
 <div class="bar"><a class="btn btn-kakao demo-link" href="#" data-what="카카오톡 채널">카톡 문의</a><a class="btn btn-main" href="#trial">체험 신청</a></div>
 <div class="toast" id="toast" role="status"></div>
 <script>

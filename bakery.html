@@ -43,8 +43,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .facts{display:flex;gap:22px;margin-top:28px;font-size:14px;color:var(--soft);flex-wrap:wrap}
 .facts b{display:block;color:var(--ink);font-size:16px}
-.art{aspect-ratio:1/1;border-radius:32px;background:radial-gradient(circle at 30% 25%,#fbe3b3 0,#f3c98a 38%,#e2a660 70%,#c98543 100%);position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(120,60,20,.5)}
-.art svg{position:absolute;inset:0;width:100%;height:100%}
+.art{aspect-ratio:1/1;border-radius:32px;background:#c98543;position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(120,60,20,.5)}
+.art img,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.art::after,.ph.line::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,250,242,.7);border-radius:22px;pointer-events:none}
 .art .tag{position:absolute;left:18px;bottom:18px;background:var(--paper);border-radius:14px;padding:10px 14px;font-size:14px;box-shadow:0 8px 20px -10px rgba(0,0,0,.3)}
 .art .tag b{color:var(--crust)}
 /* sections */
@@ -58,10 +59,37 @@ section{padding:64px 0}
 .slot time{font-family:"Gowun Batang",serif;font-size:28px;font-weight:700;color:var(--crust);display:block}
 .slot b{display:block;margin-top:4px}
 .slot span{font-size:14px;color:var(--soft)}
-.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.menu{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:18px;align-items:stretch}
 .item{background:var(--paper);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
-.thumb{aspect-ratio:4/3;display:grid;place-items:center}
-.thumb svg{width:62%;height:auto}
+.ph{position:relative;overflow:hidden;background:#e2c9a3}
+.thumb{aspect-ratio:4/3}
+.board{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:8px 22px}
+.board div{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.board div:last-child{border-bottom:0}
+.board b{font-family:"Gowun Batang",serif;font-size:18px}
+.board em{font-style:normal;font-weight:700}
+.board span{grid-column:1/-1;font-size:14px;color:var(--soft)}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.duo{position:relative;padding:0 18% 40px 0}
+.duo .shop{aspect-ratio:4/5;border-radius:24px}
+.duo .owner{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:1/1;border-radius:20px;border:6px solid var(--bg)}
+.story blockquote{font-family:"Gowun Batang",serif;font-size:clamp(21px,2.3vw,28px);line-height:1.6}
+.story .who{margin-top:16px;color:var(--soft);font-size:15px}
+.story .who b{color:var(--ink)}
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.pts div{border-top:2px solid var(--crust);padding-top:10px;font-size:14px;color:var(--soft)}
+.pts b{display:block;color:var(--ink);font-size:16px}
+/* insta */
+.ig-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.ig-h b{font-size:18px}.ig-h span{color:var(--soft);font-size:14px}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.ig a{position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:8px;display:block;background:#e2c9a3}
+.ig img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+@media (hover:hover) and (pointer:fine){.ig a:hover img{transform:scale(1.05)}}
+.biz{display:grid;gap:4px;line-height:1.7}
+.biz.r{text-align:right}@media (max-width:600px){.biz.r{text-align:left}}
+.biz b{color:var(--ink)}
 .item .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
 .item h3{font-size:19px}
 .item p{font-size:14px;color:var(--soft);flex:1}
@@ -96,14 +124,14 @@ section{padding:64px 0}
 .addr b{display:block}
 .addr span{font-size:14px;color:var(--soft)}
 footer{padding:36px 0 calc(90px + env(safe-area-inset-bottom));font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:end}
 /* mobile bottom bar */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,250,242,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
 .bar .btn{flex:1;padding:12px 10px}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;width:max-content;max-width:calc(100% - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 /* responsive */
-@media (max-width:1100px){.menu{grid-template-columns:repeat(3,1fr)}.timeline{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1100px){.menu{grid-template-columns:1fr 1fr}.board{grid-column:1/-1}.timeline{grid-template-columns:repeat(3,1fr)}.story{gap:32px}}
 @media (max-width:960px) and (min-width:700px) and (max-height:640px){
  /* 펼침 가로: 낮은 화면 */
  .hero{padding:28px 0 20px}.hero .wrap{grid-template-columns:1.3fr 1fr;gap:28px}.hero h1{font-size:38px}.art{aspect-ratio:4/3.4}
@@ -114,18 +142,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .hero{padding:32px 0 24px}.hero .wrap{grid-template-columns:1.15fr 1fr;gap:20px}.hero h1{font-size:34px}.facts{gap:14px}
  .art{aspect-ratio:3/4}
  .menu{grid-template-columns:repeat(2,1fr)}
- .cake-grid,.visit-grid{grid-template-columns:1fr}
+ .cake-grid,.visit-grid,.story{grid-template-columns:1fr}
+ .duo{max-width:520px}.ig{grid-template-columns:repeat(3,1fr)}
  .timeline{grid-template-columns:repeat(2,1fr)}
  .bar{display:flex}
  nav .btn{display:none}
 }
 @media (max-width:600px){
  .hero{padding:22px 0 20px}.hero .wrap{grid-template-columns:1fr;gap:18px}.hero h1{font-size:31px}
- .art{aspect-ratio:16/7;border-radius:22px}.art .tag{left:12px;bottom:12px;padding:7px 11px;font-size:13px}
+ .art{aspect-ratio:16/9;border-radius:22px;order:-1}.art::after{inset:8px;border-radius:16px}.pts{grid-template-columns:1fr 1fr 1fr;gap:8px}.pts div{font-size:13px}.art .tag{left:12px;bottom:12px;padding:7px 11px;font-size:13px}
 }
 @media (max-width:420px){
  section{padding:44px 0}
- .menu{gap:12px}.item .body{padding:12px}.item h3{font-size:17px}.item p{font-size:13px}
+ .menu{gap:12px}.item .body{padding:12px}.item h3{font-size:17px}.item p{font-size:13px}.board{padding:4px 16px}
  .timeline .slot:last-child{grid-column:1/-1}
  .hero p.lead{font-size:16px}
 }
@@ -135,7 +164,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="demo"><b>견본 페이지</b> · 실제 가게가 아니에요. 이름·가격·주소는 모두 예시입니다.</div>
 <nav><div class="wrap">
  <a class="logo" href="#top" aria-label="밀과 오븐 처음으로"><svg viewBox="0 0 32 32" fill="none"><ellipse cx="16" cy="19" rx="13" ry="8" fill="#b5652b"/><path d="M8 17c2-3 4-3 6 0M14 16c2-3 4-3 6 0M20 17c1.5-2.5 3.5-2.5 5 0" stroke="#f1c76b" stroke-width="2" stroke-linecap="round"/></svg>밀과 오븐</a>
- <div class="links"><a href="#oven">오늘 나오는 빵</a><a href="#menu">메뉴</a><a href="#cake">케이크 예약</a><a href="#visit">오시는 길</a></div>
+ <div class="links"><a href="#oven">오늘 나오는 빵</a><a href="#menu">메뉴</a><a href="#story">굽는 사람</a><a href="#cake">케이크 예약</a><a href="#visit">오시는 길</a></div>
  <a class="btn btn-main btn-sm" href="#cake">케이크 예약</a>
 </div></nav>
 
@@ -150,15 +179,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <div class="facts"><div><b>08:00 – 20:00</b>월요일 쉼</div><div><b>예시역 3번 출구</b>걸어서 4분</div><div><b>주차 2대</b>가게 앞</div></div>
  </div>
- <div class="art" aria-hidden="true">
-  <svg viewBox="0 0 400 400"><defs><linearGradient id="cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d58a45"/><stop offset="1" stop-color="#9c5220"/></linearGradient></defs>
-   <circle cx="320" cy="80" r="44" fill="#fff4dc" opacity=".55"/>
-   <ellipse cx="200" cy="300" rx="170" ry="34" fill="#7a3f17" opacity=".25"/>
-   <path d="M60 270c0-70 60-120 140-120s140 50 140 120c0 18-20 28-140 28S60 288 60 270z" fill="url(#cr)"/>
-   <path d="M110 205c18-22 40-22 58 4M168 190c20-24 44-24 64 2M232 205c18-22 40-22 58 4" stroke="#f7d58f" stroke-width="9" stroke-linecap="round" fill="none"/>
-   <g fill="#fff8ea" opacity=".9"><circle cx="140" cy="240" r="3"/><circle cx="180" cy="250" r="2.5"/><circle cx="230" cy="244" r="3"/><circle cx="268" cy="256" r="2.5"/><circle cx="205" cy="230" r="2"/></g>
-   <path d="M150 120c-8-18 8-26 0-44M200 112c-8-18 8-26 0-44M250 120c-8-18 8-26 0-44" stroke="#fff8ea" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/>
-  </svg>
+ <div class="art">
+  <img src="img/bakery-hero.jpg" width="1408" height="792" alt="바구니에 담긴 갓 구운 빵들" fetchpriority="high" style="object-position:40% 50%">
   <div class="tag">지금 막 나온 빵 · <b>깜파뉴</b></div>
  </div>
 </div></header>
@@ -177,10 +199,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="menu"><div class="wrap">
  <div class="sec-h"><h2>자주 찾는 빵</h2><p>가격은 예시예요. 실제 제작 땐 사장님 메뉴판 그대로 넣어 드려요.</p></div>
  <div class="menu">
-  <article class="item"><div class="thumb" style="background:#f3dcb8"><svg viewBox="0 0 100 70"><path d="M8 50c0-22 19-38 42-38s42 16 42 38c0 6-12 9-42 9S8 56 8 50z" fill="#c8823f"/><g fill="#fff" opacity=".9"><circle cx="35" cy="30" r="1.8"/><circle cx="52" cy="26" r="1.8"/><circle cx="66" cy="33" r="1.8"/></g></svg></div><div class="body"><h3>소금빵<span class="badge">인기</span></h3><p>버터를 품고 겉은 바삭, 속은 촉촉.</p><div class="price">3,200원</div></div></article>
-  <article class="item"><div class="thumb" style="background:#ecd2a8"><svg viewBox="0 0 100 70"><path d="M10 52 C20 14 80 14 90 52Z" fill="#a95a23"/><path d="M30 30l10 14M48 24l6 18M66 30l-6 14" stroke="#f1c76b" stroke-width="3" stroke-linecap="round"/></svg></div><div class="body"><h3>깜파뉴</h3><p>발효종 이틀, 통밀 30%. 썰어 드려요.</p><div class="price">7,500원</div></div></article>
-  <article class="item"><div class="thumb" style="background:#f1dfc4"><svg viewBox="0 0 100 70"><path d="M14 46c4-20 20-30 36-30s32 10 36 30c-8 8-64 8-72 0z" fill="#d7964d"/><path d="M20 44c10-8 50-8 60 0" stroke="#8f4a1c" stroke-width="3" fill="none"/><path d="M30 34c6-4 34-4 40 0" stroke="#8f4a1c" stroke-width="3" fill="none"/></svg></div><div class="body"><h3>크루아상</h3><p>프랑스 버터 100%, 결이 살아 있어요.</p><div class="price">4,000원</div></div></article>
-  <article class="item"><div class="thumb" style="background:#efd6b0"><svg viewBox="0 0 100 70"><circle cx="50" cy="38" r="26" fill="#b86a2c"/><circle cx="50" cy="38" r="8" fill="#5a2a12"/><rect x="34" y="40" width="32" height="6" rx="2" fill="#fff4dc"/></svg></div><div class="body"><h3>앙버터</h3><p>국산 팥앙금에 두툼한 버터 한 조각.</p><div class="price">4,500원</div></div></article>
+  <article class="item"><div class="ph thumb"><img src="img/bakery-rye.jpg" width="1200" height="798" alt="호밀 깜파뉴 두 덩이와 밀 이삭" loading="lazy"></div><div class="body"><h3>호밀 깜파뉴<span class="badge">대표</span></h3><p>발효종 이틀, 호밀 30%. 원하시면 썰어 드려요.</p><div class="price">7,500원</div></div></article>
+  <article class="item"><div class="ph thumb"><img src="img/bakery-loaf.jpg" width="1200" height="800" alt="결이 보이게 썬 우유 식빵" loading="lazy"></div><div class="body"><h3>우유 식빵</h3><p>우유로만 반죽해 결대로 찢어져요. 하루 20개.</p><div class="price">5,500원</div></div></article>
+  <div class="board" aria-label="그 밖의 빵">
+   <div><b>소금빵 <i class="badge" style="font-style:normal">인기</i></b><em>3,200원</em><span>버터를 품고 겉은 바삭, 속은 촉촉</span></div>
+   <div><b>크루아상</b><em>4,000원</em><span>프랑스 버터 100%, 결이 살아 있어요</span></div>
+   <div><b>앙버터</b><em>4,500원</em><span>국산 팥앙금에 두툼한 버터 한 조각</span></div>
+   <div><b>바게트</b><em>4,800원</em><span>10:30에 나와요. 샌드위치용으로 반 잘라 드려요</span></div>
+   <div><b>단팥빵</b><em>2,800원</em><span>통팥을 직접 쑤어 넣어요</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="oven" id="story"><div class="wrap story">
+ <div class="duo">
+  <div class="ph line shop"><img src="img/bakery-shop.jpg" width="1066" height="1600" alt="나무 선반에 줄지어 놓인 빵들" loading="lazy"></div>
+  <div class="ph owner"><img src="img/bakery-owner.jpg" width="1000" height="1000" alt="앞치마를 두르고 팔짱 낀 제빵사" loading="lazy" style="object-position:50% 25%"></div>
+ </div>
+ <div>
+  <span class="kicker">굽는 사람</span>
+  <blockquote>"빵은 전날 밤에 반죽해서 아침에 굽습니다. 그날 구운 건 그날 다 팔고, 남으면 저녁에 할인해요."</blockquote>
+  <p class="who"><b>대표 제빵사</b> · 경력·이야기는 실제 제작 때 사장님 이야기로 채워요</p>
+  <div class="pts"><div><b>천연 발효종</b>이스트 줄이고 천천히</div><div><b>당일 생산</b>어제 빵 안 팔아요</div><div><b>국산 팥</b>앙금 직접 쑤기</div></div>
  </div>
 </div></section>
 
@@ -228,7 +268,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  </div>
 </div></section>
 
-<footer><div class="wrap"><span>밀과 오븐 (견본) · 대표 예시 · 010-0000-0000</span><span>원페이지 제작 견본 1 / 3</span></div></footer>
+<section style="padding-top:0"><div class="wrap">
+ <div class="ig-h"><div><b>인스타그램 @milgwa.oven</b> <span>· 그날 나온 빵을 올려요</span></div><a class="btn btn-line btn-sm demo-link" href="#" data-what="인스타그램">인스타 보기</a></div>
+ <div class="ig"><a class="demo-link" href="#" data-what="인스타그램"><img src="img/bakery-hero.jpg" alt="빵 바구니" loading="lazy" style="object-position:30% 50%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/bakery-rye.jpg" alt="깜파뉴" loading="lazy" style="object-position:50% 50%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/bakery-shop.jpg" alt="빵 진열대" loading="lazy" style="object-position:50% 80%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/bakery-loaf.jpg" alt="우유 식빵" loading="lazy" style="object-position:40% 50%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/bakery-owner.jpg" alt="제빵사" loading="lazy" style="object-position:50% 20%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/bakery-shop.jpg" alt="가게 선반" loading="lazy" style="object-position:50% 25%"></a></div>
+</div></section>
+
+<footer><div class="wrap"><div class="biz"><b>밀과 오븐 (견본)</b><span>대표 홍길동(예시) · 사업자등록번호 000-00-00000(예시)</span><span>예시시 예시구 골목길 12, 1층 · 010-0000-0000</span></div><div class="biz r"><span>원페이지 제작 견본 1 / 3</span><span>Photo: Unsplash</span></div></div></footer>
 
 <div class="bar"><a class="btn btn-line demo-link" href="#" data-what="전화">전화</a><a class="btn btn-kakao demo-link" href="#" data-what="카카오톡 채널">카톡 예약</a><a class="btn btn-main demo-link" href="#" data-what="네이버 지도">길찾기</a></div>
 <div class="toast" id="toast" role="status"></div>

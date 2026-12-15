@@ -44,8 +44,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .promise{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
 .promise div{border-top:2px solid var(--ink);padding-top:10px;font-size:14px;color:var(--soft)}
 .promise b{display:block;color:var(--ink);font-size:15px}
-.visual{position:relative;aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;background:linear-gradient(160deg,#cfd9cf,#8aa08f 60%,#5e7464)}
-.visual svg{position:absolute;inset:0;width:100%;height:100%}
+.visual{position:relative;aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;background:#8aa08f}
+.visual img,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.visual::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.75);border-radius:208px 208px 10px 10px;pointer-events:none}
+.ph{position:relative;overflow:hidden;background:var(--sage-l)}
 .visual .chip{position:absolute;right:16px;bottom:16px;background:#fff;border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
 .visual .chip b{color:var(--sage)}
 section{padding:72px 0}
@@ -57,7 +59,10 @@ section{padding:72px 0}
 .tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
 .tab{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;font:500 15px "Noto Sans KR";cursor:pointer;color:var(--soft)}
 .tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.plist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.price-grid{display:grid;grid-template-columns:.75fr 1.6fr;gap:44px;align-items:start}
+.price-pic{aspect-ratio:3/4;border-radius:var(--r)}
+.price-pic figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);border-radius:8px;padding:5px 10px;font-size:13px;font-weight:500}
+.plist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 32px}
 .pitem{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .pitem b{font-size:17px;font-weight:500}
 .pitem .won{font-weight:700;font-size:17px;text-align:right}
@@ -66,8 +71,19 @@ section{padding:72px 0}
 .pnote{margin-top:16px;font-size:14px;color:var(--soft)}
 /* designer */
 .designer{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
-.portrait{aspect-ratio:1/1;border-radius:50%;background:var(--sage-l);position:relative;overflow:hidden;max-width:380px;width:100%;justify-self:center}
-.portrait svg{position:absolute;inset:0;width:100%;height:100%}
+.portrait{aspect-ratio:1/1;border-radius:50%;max-width:380px;width:100%;justify-self:center}
+.portrait img{object-position:50% 18%}
+.space{aspect-ratio:21/8;border-radius:var(--r);margin-bottom:16px}
+.space figcaption{position:absolute;left:16px;bottom:16px;background:rgba(22,22,22,.78);color:#fff;border-radius:10px;padding:8px 14px;font-size:14px}
+/* insta */
+.ig-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:40px 0 14px;flex-wrap:wrap}
+.ig-h b{font-size:18px}.ig-h span{color:var(--soft);font-size:14px}
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.ig a{position:relative;aspect-ratio:1/1;overflow:hidden;display:block;background:var(--sage-l)}
+.ig img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+@media (hover:hover) and (pointer:fine){.ig a:hover img{transform:scale(1.05)}}
+.biz{display:grid;gap:4px;line-height:1.7}
+.biz.r{text-align:right}@media (max-width:600px){.biz.r{text-align:left}}.biz b{color:var(--ink)}
 .quote{font-family:"Noto Serif KR",serif;font-size:clamp(20px,2.2vw,26px);line-height:1.6}
 .who{margin-top:18px;color:var(--soft);font-size:15px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
@@ -92,7 +108,7 @@ section{padding:72px 0}
 .card .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
 .card .btn{margin-top:14px;width:100%}
 footer{padding:32px 0 calc(90px + env(safe-area-inset-bottom));font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:end}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
 .bar .btn{flex:1;padding:12px 8px}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;width:max-content;max-width:calc(100% - 32px);text-align:center}
@@ -101,19 +117,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  .hero{padding:28px 0}.hero .wrap{grid-template-columns:1.4fr 1fr;gap:28px}.hero h1{font-size:34px}.visual{aspect-ratio:1/1}
  section{padding:44px 0}nav .wrap{height:48px}.promise{margin-top:20px}
 }
-@media (max-width:900px){.book-grid,.rules,.info{grid-template-columns:1fr 1fr}.info .card:last-child{grid-column:1/-1}.book-grid .way:last-child{grid-column:1/-1}.sec-h{grid-template-columns:1fr;gap:8px}}
+@media (max-width:900px){.price-grid{grid-template-columns:1fr 1.5fr;gap:28px}.plist{grid-template-columns:1fr}.book-grid,.rules,.info{grid-template-columns:1fr 1fr}.info .card:last-child{grid-column:1/-1}.book-grid .way:last-child{grid-column:1/-1}.sec-h{grid-template-columns:1fr;gap:8px}}
 @media (max-width:760px){
  .links{display:none}nav .btn{display:none}
  .hero{padding:30px 0 30px}.hero .wrap{grid-template-columns:1.2fr 1fr;gap:20px}.hero h1{font-size:32px}
  .promise{grid-template-columns:1fr;gap:8px}
  .plist{grid-template-columns:1fr}
+ .ig{grid-template-columns:repeat(3,1fr)}.space{aspect-ratio:16/8}
  .designer{grid-template-columns:1fr 1.6fr;gap:24px}
  .bar{display:flex}
 }
 @media (max-width:600px){
  section{padding:48px 0}
  .hero{padding:22px 0}.hero .wrap{grid-template-columns:1fr;gap:20px}.hero h1{font-size:30px;margin:10px 0 12px}
- .visual{aspect-ratio:16/8;border-radius:120px 120px 14px 14px}
+ .visual{aspect-ratio:16/10;border-radius:120px 120px 14px 14px;order:-1}.visual::after{inset:8px;border-radius:112px 112px 8px 8px}.visual img{object-position:50% 35%}
+ .price-grid{grid-template-columns:1fr;gap:20px}.price-pic{aspect-ratio:16/9}.space{aspect-ratio:4/3}
  .promise{grid-template-columns:repeat(3,1fr)}.promise div{font-size:13px}
  .book-grid,.rules,.info{grid-template-columns:1fr}
  .designer{grid-template-columns:1fr}.portrait{max-width:200px}
@@ -139,23 +157,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
   <div class="promise"><div><b>100% 예약제</b>대기 없음</div><div><b>사진 상담</b>카톡으로 미리</div><div><b>가격 먼저</b>추가금 미리 안내</div></div>
  </div>
- <div class="visual" aria-hidden="true">
-  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
-   <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".85">
-    <path d="M40 520C80 380 60 260 150 160S330 90 360 -20" stroke-width="3"/>
-    <path d="M70 520C110 380 90 270 180 175S350 110 390 0" stroke-width="2" opacity=".7"/>
-    <path d="M10 520C50 390 30 250 120 150S300 70 330 -30" stroke-width="2" opacity=".55"/>
-    <path d="M100 520C140 390 120 290 210 195S380 130 420 20" stroke-width="1.5" opacity=".45"/>
-    <path d="M-20 520C20 400 0 240 90 140S270 50 300 -40" stroke-width="1.5" opacity=".35"/>
-   </g>
-   <circle cx="300" cy="120" r="40" fill="#fff" opacity=".18"/>
-  </svg>
+ <div class="visual">
+  <img src="img/hair-hero.jpg" width="1239" height="1548" alt="가위로 긴 머리 끝을 다듬는 모습" fetchpriority="high">
   <div class="chip">이번 주 빈자리 <b>목 14:00 · 토 11:00</b></div>
  </div>
 </div></header>
 
 <section class="price-sec" id="price"><div class="wrap">
  <div class="sec-h"><h2>시술과 가격</h2><p>기장 추가금, 클리닉 여부까지 예약 전에 다 적어 두었어요. 머리 상태는 사진으로 미리 보내 주시면 정확한 금액을 알려 드려요.</p></div>
+ <div class="price-grid">
+ <figure class="ph price-pic"><img id="pp" src="img/hair-curl.jpg" width="898" height="1600" alt="고데기로 웨이브를 넣는 모습" loading="lazy"><figcaption id="pc">커트·드라이</figcaption></figure>
+ <div>
  <div class="tabs" role="tablist">
   <button class="tab" role="tab" aria-selected="true" data-t="cut">커트</button>
   <button class="tab" role="tab" aria-selected="false" data-t="perm">펌</button>
@@ -179,11 +191,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="pitem"><b>탈색 1회</b><span class="won">70,000원</span><span>톤 상태에 따라 횟수 상담</span><span class="time">1시간 30분</span></div>
   <div class="pitem"><b>클리닉 추가</b><span class="won">+30,000원</span><span>손상 심한 모발 권해 드려요</span><span class="time">+20분</span></div>
  </div>
+ </div></div>
  <p class="pnote">※ 가격은 예시예요. 실제 제작 땐 사장님 가격표 그대로, 바뀌면 바로 고쳐 드려요.</p>
 </div></section>
 
 <section id="designer"><div class="wrap designer">
- <div class="portrait" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="82" r="34" fill="#5e7464"/><path d="M66 80c0-28 16-44 34-44s34 16 34 44c-8-14-20-20-34-20s-26 6-34 20z" fill="#161616"/><path d="M40 200c4-44 30-66 60-66s56 22 60 66z" fill="#161616"/><rect x="120" y="150" width="34" height="8" rx="4" fill="#dfe7df" transform="rotate(-30 137 154)"/></svg></div>
+ <div class="ph portrait"><img src="img/hair-owner.jpg" width="1000" height="1500" alt="대표 디자이너 사진(예시)" loading="lazy"></div>
  <div>
   <p class="quote">"머리는 2주 뒤에 예뻐야 진짜라고 생각해요. 집에서 말리기만 해도 모양이 나오게 잘라 드릴게요."</p>
   <p class="who">대표 디자이너 · 경력과 자격은 실제 제작 때 사장님 정보로 채워요</p>
@@ -206,19 +219,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </div></section>
 
 <section id="info"><div class="wrap">
+ <figure class="ph space"><img src="img/hair-space.jpg" width="1400" height="933" alt="밝은 매장 안 제품 선반과 카운터" loading="lazy"><figcaption>의자 하나, 손님 한 분 · 매장 사진은 실제 제작 때 사장님 사진으로</figcaption></figure>
  <div class="info">
   <div class="card"><h3>영업 시간</h3><div class="row"><span>화 – 토</span><b>10:00 – 20:00</b></div><div class="row"><span>일요일</span><b>11:00 – 17:00</b></div><div class="row"><span>월요일</span><b>쉬어요</b></div></div>
   <div class="card"><h3>위치</h3><p>예시시 예시구 예시로 34, 2층<br>예시역 1번 출구 바로 앞 건물</p><a class="btn btn-dark btn-sm demo-link" href="#" data-what="네이버 지도">네이버 지도 열기</a></div>
   <div class="card"><h3>인스타그램</h3><p>그날 한 머리를 올려요. 비슷한 머리 찾을 때 보세요.</p><a class="btn btn-line btn-sm demo-link" href="#" data-what="인스타그램">@예시계정 보기</a></div>
  </div>
+ <div class="ig-h"><div><b>인스타그램 @gyeol.hair</b> <span>· 그날 한 머리를 올려요</span></div><a class="btn btn-line btn-sm demo-link" href="#" data-what="인스타그램">인스타 보기</a></div>
+ <div class="ig"><a class="demo-link" href="#" data-what="인스타그램"><img src="img/hair-hero.jpg" alt="커트" loading="lazy" style="object-position:50% 40%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/hair-perm.jpg" alt="펌 롯드" loading="lazy" style="object-position:50% 50%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/hair-curl.jpg" alt="웨이브" loading="lazy" style="object-position:50% 45%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/hair-space.jpg" alt="매장" loading="lazy" style="object-position:30% 50%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/hair-owner.jpg" alt="디자이너" loading="lazy" style="object-position:50% 20%"></a><a class="demo-link" href="#" data-what="인스타그램"><img src="img/hair-curl.jpg" alt="드라이 마무리" loading="lazy" style="object-position:50% 80%"></a></div>
 </div></section>
 
-<footer><div class="wrap"><span>결 헤어 (견본) · 대표 예시</span><span>원페이지 제작 견본 2 / 3</span></div></footer>
+<footer><div class="wrap"><div class="biz"><b>결 헤어 (견본)</b><span>대표 김예시(예시) · 사업자등록번호 000-00-00000(예시)</span><span>예시시 예시구 예시로 34, 2층 · 010-0000-0000</span></div><div class="biz r"><span>원페이지 제작 견본 2 / 3</span><span>Photo: Unsplash</span></div></div></footer>
 <div class="bar"><a class="btn btn-kakao demo-link" href="#" data-what="카카오톡 채널">카톡 상담</a><a class="btn btn-naver demo-link" href="#" data-what="네이버 예약"><span class="n">N</span>예약하기</a></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
 (function(){var t=document.getElementById('toast'),h;document.querySelectorAll('.demo-link').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();t.textContent='견본이라 연결은 안 돼요. 실제로는 사장님 '+a.dataset.what+'(으)로 바로 열려요.';t.classList.add('on');clearTimeout(h);h=setTimeout(function(){t.classList.remove('on')},2600)})});
-var tabs=document.querySelectorAll('.tab');tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===b)});document.querySelectorAll('.plist').forEach(function(p){p.hidden=p.dataset.p!==b.dataset.t})})})})();
+var tabs=document.querySelectorAll('.tab');tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===b)});document.querySelectorAll('.plist').forEach(function(p){p.hidden=p.dataset.p!==b.dataset.t});var m={cut:['hair-curl','커트·드라이'],perm:['hair-perm','펌'],color:['hair-hero','염색']}[b.dataset.t];document.getElementById('pp').src='img/'+m[0]+'.jpg';document.getElementById('pc').textContent=m[1]})})})();
 </script>
 </body>
 </html>

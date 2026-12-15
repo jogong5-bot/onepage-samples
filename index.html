@@ -23,7 +23,7 @@ header p{color:var(--soft);max-width:40em}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 @media (hover:hover) and (pointer:fine){.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}}
 .prev{aspect-ratio:16/10;display:grid;place-items:center;font-size:clamp(22px,2.4vw,30px);font-weight:800;letter-spacing:-.02em;position:relative}
-.prev small{position:absolute;left:14px;top:12px;font-size:12px;font-weight:700;background:rgba(255,255,255,.85);border-radius:6px;padding:2px 8px;letter-spacing:0}
+.prev small{position:absolute;left:14px;top:12px;font-size:12px;font-weight:700;color:#222;text-shadow:none;background:rgba(255,255,255,.85);border-radius:6px;padding:2px 8px;letter-spacing:0}
 .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
 .body h2{font-size:19px}
 .body p{color:var(--soft);font-size:15px;flex:1}
@@ -47,9 +47,9 @@ footer{padding:20px 0 calc(28px + env(safe-area-inset-bottom));font-size:13px;co
 </div></header>
 <main class="wrap">
  <div class="grid">
-  <a class="card" href="bakery.html"><div class="prev" style="background:linear-gradient(135deg,#fbe3b3,#d99a55);color:#2b2119"><small>견본 1</small>밀과 오븐</div><div class="body"><h2>동네 빵집</h2><p>빵 나오는 시간표, 메뉴, 생일 케이크 카톡 예약, 약도.</p><div class="tags"><span>카카오톡 예약</span><span>지도 길찾기</span><span>하단 고정 버튼</span></div><span class="go">견본 보기 →</span></div></a>
-  <a class="card" href="hair.html"><div class="prev" style="background:linear-gradient(160deg,#dfe7df,#7f9786);color:#161616"><small>견본 2</small>결 헤어</div><div class="body"><h2>1인 미용실</h2><p>시술별 가격·시간표, 디자이너 소개, 네이버 예약, 예약 규칙.</p><div class="tags"><span>네이버 예약</span><span>가격 탭</span><span>사진 상담</span></div><span class="go">견본 보기 →</span></div></a>
-  <a class="card" href="pilates.html"><div class="prev" style="background:linear-gradient(135deg,#ebe8ff,#c9f0df);color:#1f1d36"><small>견본 3</small>숨 필라테스</div><div class="body"><h2>필라테스 스튜디오</h2><p>수업 종류, 주간 시간표, 체험 신청서, 자주 묻는 것.</p><div class="tags"><span>체험 신청서</span><span>시간표</span><span>FAQ</span></div><span class="go">견본 보기 →</span></div></a>
+  <a class="card" href="bakery.html"><div class="prev" style="background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,.05)),url(img/bakery-hero.jpg) 40% 50%/cover;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.4)"><small>견본 1</small>밀과 오븐</div><div class="body"><h2>동네 빵집</h2><p>빵 나오는 시간표, 메뉴, 생일 케이크 카톡 예약, 약도.</p><div class="tags"><span>카카오톡 예약</span><span>지도 길찾기</span><span>하단 고정 버튼</span></div><span class="go">견본 보기 →</span></div></a>
+  <a class="card" href="hair.html"><div class="prev" style="background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,.05)),url(img/hair-hero.jpg) 50% 35%/cover;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.4)"><small>견본 2</small>결 헤어</div><div class="body"><h2>1인 미용실</h2><p>시술별 가격·시간표, 디자이너 소개, 네이버 예약, 예약 규칙.</p><div class="tags"><span>네이버 예약</span><span>가격 탭</span><span>사진 상담</span></div><span class="go">견본 보기 →</span></div></a>
+  <a class="card" href="pilates.html"><div class="prev" style="background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,.05)),url(img/pilates-hero.jpg) 50% 35%/cover;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.4)"><small>견본 3</small>숨 필라테스</div><div class="body"><h2>필라테스 스튜디오</h2><p>수업 종류, 주간 시간표, 체험 신청서, 자주 묻는 것.</p><div class="tags"><span>체험 신청서</span><span>시간표</span><span>FAQ</span></div><span class="go">견본 보기 →</span></div></a>
  </div>
  <div class="what">
   <div><b>휴대폰 먼저</b>손님 대부분이 폰으로 봐요</div>
@@ -58,6 +58,6 @@ footer{padding:20px 0 calc(28px + env(safe-area-inset-bottom));font-size:13px;co
   <div><b>고치기 쉽게</b>가격·시간 바뀌면 바로 수정</div>
  </div>
 </main>
-<footer><div class="wrap">이 페이지와 견본 3개는 제작 예시입니다. 실제 가게·후기·가격이 아닙니다.</div></footer>
+<footer><div class="wrap">이 페이지와 견본 3개는 제작 예시입니다. 실제 가게·후기·가격이 아닙니다. · Photo: Unsplash</div></footer>
 </body>
 </html>
