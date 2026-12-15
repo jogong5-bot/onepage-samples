@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>결 헤어 — 원페이지 견본</title>
+<meta name="description" content="1인 미용실 원페이지 견본. 실제 가게가 아닌 예시입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--paper:#fff;--ink:#161616;--soft:#6b6b66;--line:#e2dfd8;--sage:#5e7464;--sage-l:#dfe7df;--naver:#03c75a;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:"Noto Sans KR",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,.serif{font-family:"Noto Serif KR",serif;font-weight:500;letter-spacing:-.02em}
+a{color:inherit}
+button,a{touch-action:manipulation}
+.btn{user-select:none;-webkit-user-select:none}
+.demo{background:var(--sage);color:#fff;font-size:13px;text-align:center;padding:7px 16px;padding-top:max(7px,env(safe-area-inset-top))}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+nav{position:sticky;top:0;z-index:20;background:rgba(244,242,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{font-family:"Noto Serif KR",serif;font-weight:700;font-size:21px;text-decoration:none;letter-spacing:.04em}
+.logo small{font-family:"Noto Sans KR";font-weight:400;font-size:12px;color:var(--soft);margin-left:6px;letter-spacing:.1em}
+.links{display:flex;gap:24px;font-size:15px}
+.links a{text-decoration:none;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:14px 22px;font:700 15px "Noto Sans KR",sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s,opacity .15s}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-naver{background:var(--naver);color:#fff}
+.btn-kakao{background:#fee500;color:#191600}
+.btn-line{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-sm{padding:9px 14px;font-size:14px}
+.n{display:inline-grid;place-items:center;width:18px;height:18px;background:#fff;color:var(--naver);border-radius:3px;font-weight:900;font-size:12px}
+@media (hover:hover) and (pointer:fine){.btn:hover{opacity:.88}.links a:hover{color:var(--ink)}}
+/* hero */
+.hero{padding:60px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.16em;color:var(--sage);font-weight:700}
+.hero h1{font-size:clamp(34px,4.4vw,58px);line-height:1.25;margin:14px 0 18px}
+.hero p{color:var(--soft);font-size:17px;max-width:30em}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.promise div{border-top:2px solid var(--ink);padding-top:10px;font-size:14px;color:var(--soft)}
+.promise b{display:block;color:var(--ink);font-size:15px}
+.visual{position:relative;aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;background:linear-gradient(160deg,#cfd9cf,#8aa08f 60%,#5e7464)}
+.visual svg{position:absolute;inset:0;width:100%;height:100%}
+.visual .chip{position:absolute;right:16px;bottom:16px;background:#fff;border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.visual .chip b{color:var(--sage)}
+section{padding:72px 0}
+.sec-h{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;align-items:end;margin-bottom:32px}
+.sec-h h2{font-size:clamp(26px,3vw,38px);line-height:1.3}
+.sec-h p{color:var(--soft)}
+/* price */
+.price-sec{background:var(--paper)}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;font:500 15px "Noto Sans KR";cursor:pointer;color:var(--soft)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.pitem{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pitem b{font-size:17px;font-weight:500}
+.pitem .won{font-weight:700;font-size:17px;text-align:right}
+.pitem span{font-size:14px;color:var(--soft)}
+.pitem .time{text-align:right}
+.pnote{margin-top:16px;font-size:14px;color:var(--soft)}
+/* designer */
+.designer{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.portrait{aspect-ratio:1/1;border-radius:50%;background:var(--sage-l);position:relative;overflow:hidden;max-width:380px;width:100%;justify-self:center}
+.portrait svg{position:absolute;inset:0;width:100%;height:100%}
+.quote{font-family:"Noto Serif KR",serif;font-size:clamp(20px,2.2vw,26px);line-height:1.6}
+.who{margin-top:18px;color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{background:var(--sage-l);color:var(--sage);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
+/* booking */
+.book{background:var(--ink);color:#f4f2ee}
+.book .sec-h p{color:#b9b9b2}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.way{background:#232323;border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px}
+.way .no{font-size:13px;color:#9fb3a4;letter-spacing:.12em;font-weight:700}
+.way h3{font-size:20px;font-weight:700}
+.way p{color:#b9b9b2;font-size:15px;flex:1}
+.way .btn{width:100%}
+.rules{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rules div{border-left:2px solid #9fb3a4;padding-left:14px;font-size:14px;color:#cfcfc8}
+.rules b{display:block;color:#fff;font-size:15px}
+/* info */
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card h3{font-size:15px;color:var(--sage);letter-spacing:.1em;margin-bottom:10px}
+.card p{font-size:15px}
+.card .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.card .btn{margin-top:14px;width:100%}
+footer{padding:32px 0 calc(90px + env(safe-area-inset-bottom));font-size:13px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.bar .btn{flex:1;padding:12px 8px}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;width:max-content;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:960px) and (min-width:700px) and (max-height:640px){
+ .hero{padding:28px 0}.hero .wrap{grid-template-columns:1.4fr 1fr;gap:28px}.hero h1{font-size:34px}.visual{aspect-ratio:1/1}
+ section{padding:44px 0}nav .wrap{height:48px}.promise{margin-top:20px}
+}
+@media (max-width:900px){.book-grid,.rules,.info{grid-template-columns:1fr 1fr}.info .card:last-child{grid-column:1/-1}.book-grid .way:last-child{grid-column:1/-1}.sec-h{grid-template-columns:1fr;gap:8px}}
+@media (max-width:760px){
+ .links{display:none}nav .btn{display:none}
+ .hero{padding:30px 0 30px}.hero .wrap{grid-template-columns:1.2fr 1fr;gap:20px}.hero h1{font-size:32px}
+ .promise{grid-template-columns:1fr;gap:8px}
+ .plist{grid-template-columns:1fr}
+ .designer{grid-template-columns:1fr 1.6fr;gap:24px}
+ .bar{display:flex}
+}
+@media (max-width:600px){
+ section{padding:48px 0}
+ .hero{padding:22px 0}.hero .wrap{grid-template-columns:1fr;gap:20px}.hero h1{font-size:30px;margin:10px 0 12px}
+ .visual{aspect-ratio:16/8;border-radius:120px 120px 14px 14px}
+ .promise{grid-template-columns:repeat(3,1fr)}.promise div{font-size:13px}
+ .book-grid,.rules,.info{grid-template-columns:1fr}
+ .designer{grid-template-columns:1fr}.portrait{max-width:200px}
+}
+</style>
+</head>
+<body>
+<div class="demo">견본 페이지 · 실제 미용실이 아니에요. 이름·가격·주소는 모두 예시입니다.</div>
+<nav><div class="wrap">
+ <a class="logo" href="#top">결 헤어<small>1인 예약제</small></a>
+ <div class="links"><a href="#price">시술·가격</a><a href="#designer">디자이너</a><a href="#book">예약 방법</a><a href="#info">시간·위치</a></div>
+ <a class="btn btn-naver btn-sm demo-link" href="#" data-what="네이버 예약"><span class="n">N</span>예약하기</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <div class="eyebrow">ONE CHAIR · ONE GUEST</div>
+  <h1>한 번에 한 분만,<br>처음부터 끝까지<br>한 사람이 합니다</h1>
+  <p>상담부터 마무리 드라이까지 디자이너 한 명이 맡아요. 기다리는 손님도, 옮겨 다니는 자리도 없습니다.</p>
+  <div class="cta">
+   <a class="btn btn-naver demo-link" href="#" data-what="네이버 예약"><span class="n">N</span>네이버로 예약하기</a>
+   <a class="btn btn-line" href="#price">시술·가격 보기</a>
+  </div>
+  <div class="promise"><div><b>100% 예약제</b>대기 없음</div><div><b>사진 상담</b>카톡으로 미리</div><div><b>가격 먼저</b>추가금 미리 안내</div></div>
+ </div>
+ <div class="visual" aria-hidden="true">
+  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+   <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".85">
+    <path d="M40 520C80 380 60 260 150 160S330 90 360 -20" stroke-width="3"/>
+    <path d="M70 520C110 380 90 270 180 175S350 110 390 0" stroke-width="2" opacity=".7"/>
+    <path d="M10 520C50 390 30 250 120 150S300 70 330 -30" stroke-width="2" opacity=".55"/>
+    <path d="M100 520C140 390 120 290 210 195S380 130 420 20" stroke-width="1.5" opacity=".45"/>
+    <path d="M-20 520C20 400 0 240 90 140S270 50 300 -40" stroke-width="1.5" opacity=".35"/>
+   </g>
+   <circle cx="300" cy="120" r="40" fill="#fff" opacity=".18"/>
+  </svg>
+  <div class="chip">이번 주 빈자리 <b>목 14:00 · 토 11:00</b></div>
+ </div>
+</div></header>
+
+<section class="price-sec" id="price"><div class="wrap">
+ <div class="sec-h"><h2>시술과 가격</h2><p>기장 추가금, 클리닉 여부까지 예약 전에 다 적어 두었어요. 머리 상태는 사진으로 미리 보내 주시면 정확한 금액을 알려 드려요.</p></div>
+ <div class="tabs" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-t="cut">커트</button>
+  <button class="tab" role="tab" aria-selected="false" data-t="perm">펌</button>
+  <button class="tab" role="tab" aria-selected="false" data-t="color">염색</button>
+ </div>
+ <div class="plist" data-p="cut">
+  <div class="pitem"><b>여성 커트</b><span class="won">25,000원</span><span>샴푸·드라이 포함</span><span class="time">50분</span></div>
+  <div class="pitem"><b>남성 커트</b><span class="won">20,000원</span><span>다운펌 함께 하면 1만 원 할인</span><span class="time">40분</span></div>
+  <div class="pitem"><b>앞머리 커트</b><span class="won">5,000원</span><span>예약 없이 짬 날 때</span><span class="time">10분</span></div>
+  <div class="pitem"><b>어린이 커트</b><span class="won">15,000원</span><span>초등학생까지</span><span class="time">30분</span></div>
+ </div>
+ <div class="plist" data-p="perm" hidden>
+  <div class="pitem"><b>볼륨 매직</b><span class="won">120,000원~</span><span>어깨 아래 +2만 원</span><span class="time">2시간 30분</span></div>
+  <div class="pitem"><b>셋팅 펌</b><span class="won">130,000원~</span><span>커트 포함</span><span class="time">3시간</span></div>
+  <div class="pitem"><b>남성 펌</b><span class="won">60,000원</span><span>커트 포함</span><span class="time">1시간 30분</span></div>
+  <div class="pitem"><b>다운펌</b><span class="won">25,000원</span><span>옆머리 뜨는 분</span><span class="time">40분</span></div>
+ </div>
+ <div class="plist" data-p="color" hidden>
+  <div class="pitem"><b>뿌리 염색</b><span class="won">50,000원</span><span>새치 커버 포함</span><span class="time">1시간 20분</span></div>
+  <div class="pitem"><b>전체 염색</b><span class="won">90,000원~</span><span>어깨 아래 +2만 원</span><span class="time">2시간</span></div>
+  <div class="pitem"><b>탈색 1회</b><span class="won">70,000원</span><span>톤 상태에 따라 횟수 상담</span><span class="time">1시간 30분</span></div>
+  <div class="pitem"><b>클리닉 추가</b><span class="won">+30,000원</span><span>손상 심한 모발 권해 드려요</span><span class="time">+20분</span></div>
+ </div>
+ <p class="pnote">※ 가격은 예시예요. 실제 제작 땐 사장님 가격표 그대로, 바뀌면 바로 고쳐 드려요.</p>
+</div></section>
+
+<section id="designer"><div class="wrap designer">
+ <div class="portrait" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="82" r="34" fill="#5e7464"/><path d="M66 80c0-28 16-44 34-44s34 16 34 44c-8-14-20-20-34-20s-26 6-34 20z" fill="#161616"/><path d="M40 200c4-44 30-66 60-66s56 22 60 66z" fill="#161616"/><rect x="120" y="150" width="34" height="8" rx="4" fill="#dfe7df" transform="rotate(-30 137 154)"/></svg></div>
+ <div>
+  <p class="quote">"머리는 2주 뒤에 예뻐야 진짜라고 생각해요. 집에서 말리기만 해도 모양이 나오게 잘라 드릴게요."</p>
+  <p class="who">대표 디자이너 · 경력과 자격은 실제 제작 때 사장님 정보로 채워요</p>
+  <div class="tags"><span>손상모 복구</span><span>단발 레이어드</span><span>새치 커버</span><span>남성 다운펌</span></div>
+ </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+ <div class="sec-h"><h2>예약은 이렇게 하세요</h2><p>편한 방법 하나를 고르세요. 어느 쪽으로 해도 같은 예약표에 들어가요.</p></div>
+ <div class="book-grid">
+  <div class="way"><span class="no">추천</span><h3>네이버 예약</h3><p>빈 시간을 보고 바로 잡아요. 하루 전 알림도 와요.</p><a class="btn btn-naver demo-link" href="#" data-what="네이버 예약"><span class="n">N</span>빈 시간 보기</a></div>
+  <div class="way"><span class="no">사진 상담</span><h3>카카오톡 문의</h3><p>지금 머리 사진과 원하는 사진을 보내 주시면 가격과 시간을 알려 드려요.</p><a class="btn btn-kakao demo-link" href="#" data-what="카카오톡 채널">카톡 보내기</a></div>
+  <div class="way"><span class="no">급할 때</span><h3>전화</h3><p>시술 중엔 못 받을 수 있어요. 문자 남겨 주시면 바로 연락드려요.</p><a class="btn btn-line demo-link" style="color:#fff;box-shadow:inset 0 0 0 1.5px #fff" href="#" data-what="전화">010-0000-0000</a></div>
+ </div>
+ <div class="rules">
+  <div><b>10분 넘게 늦으면</b>다음 손님 때문에 시술이 줄 수 있어요.</div>
+  <div><b>바꾸기·취소</b>하루 전까지 네이버나 카톡으로 알려 주세요.</div>
+  <div><b>주차</b>건물 뒤 공영주차장, 1시간 지원해 드려요.</div>
+ </div>
+</div></section>
+
+<section id="info"><div class="wrap">
+ <div class="info">
+  <div class="card"><h3>영업 시간</h3><div class="row"><span>화 – 토</span><b>10:00 – 20:00</b></div><div class="row"><span>일요일</span><b>11:00 – 17:00</b></div><div class="row"><span>월요일</span><b>쉬어요</b></div></div>
+  <div class="card"><h3>위치</h3><p>예시시 예시구 예시로 34, 2층<br>예시역 1번 출구 바로 앞 건물</p><a class="btn btn-dark btn-sm demo-link" href="#" data-what="네이버 지도">네이버 지도 열기</a></div>
+  <div class="card"><h3>인스타그램</h3><p>그날 한 머리를 올려요. 비슷한 머리 찾을 때 보세요.</p><a class="btn btn-line btn-sm demo-link" href="#" data-what="인스타그램">@예시계정 보기</a></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span>결 헤어 (견본) · 대표 예시</span><span>원페이지 제작 견본 2 / 3</span></div></footer>
+<div class="bar"><a class="btn btn-kakao demo-link" href="#" data-what="카카오톡 채널">카톡 상담</a><a class="btn btn-naver demo-link" href="#" data-what="네이버 예약"><span class="n">N</span>예약하기</a></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){var t=document.getElementById('toast'),h;document.querySelectorAll('.demo-link').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();t.textContent='견본이라 연결은 안 돼요. 실제로는 사장님 '+a.dataset.what+'(으)로 바로 열려요.';t.classList.add('on');clearTimeout(h);h=setTimeout(function(){t.classList.remove('on')},2600)})});
+var tabs=document.querySelectorAll('.tab');tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.setAttribute('aria-selected',x===b)});document.querySelectorAll('.plist').forEach(function(p){p.hidden=p.dataset.p!==b.dataset.t})})})})();
+</script>
+</body>
+</html>
