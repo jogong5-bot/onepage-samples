@@ -5,59 +5,68 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>원페이지 견본 모음</title>
 <meta name="description" content="동네 가게용 원페이지 + 예약 버튼 견본 3개. 모두 지어낸 예시 가게입니다.">
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" rel="stylesheet">
 <style>
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"Wanted Sans";src:url(https://cdn.jsdelivr.net/npm/wanted-sans@1.0.3/fonts/webfonts/variable/complete/woff2/WantedSansVariable.woff2) format("woff2");font-weight:400 1000;font-display:swap}
 
 *{box-sizing:border-box}
-body{width:min(90%,1060px);margin:auto;color:#212721;background:#faf9f5;font:16px/1.6 Pretendard,sans-serif;word-break:keep-all}
+body{width:min(90%,1060px);margin:auto;color:#212721;background:#faf9f5;font:16px/1.6 "Wanted Sans",sans-serif;word-break:keep-all}
 h1,h2,p{margin:0}
-header{padding:60px 0 36px}
-h1{font-family:"Gmarket Sans",sans-serif;font-size:clamp(28px,4vw,52px);letter-spacing:-.06em;line-height:1.3}
+header{padding:42px 0 32px}
+header strong{display:block;color:#305846;font-size:15px;margin-bottom:10px}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5%}
+a{position:relative;display:block;border-block:1px solid #bbbcb1;padding:16px 0 22px;color:inherit;text-decoration:none}
+a>div{margin-top:18px}a>span{position:absolute;right:2px;bottom:18px}
+a b{display:block;color:#305846;margin-top:20px;font-size:15px}
+@media(min-width:681px){a p{min-height:4.8em}}
+h1{font-family:"Wanted Sans",sans-serif;font-size:clamp(28px,4vw,52px);letter-spacing:-.06em;line-height:1.3}
 header p{margin-top:16px;max-width:640px}
-a{display:grid;grid-template-columns:30% 1fr auto;align-items:center;gap:5%;padding:20px 0;border-top:1px solid #bbbcb1;color:inherit;text-decoration:none}
 a:hover h2,a:focus-visible h2{text-decoration:underline;text-underline-offset:6px}
-img{display:block;width:100%;height:clamp(140px,13vw,180px);object-fit:cover;object-position:50% 72%}
+img{display:block;width:100%;height:clamp(200px,22vw,298px);object-fit:cover;object-position:50% 72%}
 a:nth-child(2) img{object-position:center 45%;filter:grayscale(1)}
-h2{font-family:"Gmarket Sans",sans-serif;font-size:clamp(24px,3vw,36px);font-weight:500;letter-spacing:-.055em;margin:4px 0 8px}
+h2{font-family:"Wanted Sans",sans-serif;font-size:clamp(24px,3vw,36px);font-weight:760;letter-spacing:-.045em;margin:4px 0 8px}
 small,footer{color:#64675f;font-size:14px}
 a>span{font-size:28px}
-footer{border-top:1px solid #bbbcb1;padding:28px 0}
+footer{padding:28px 0}
 @media(max-width:680px){
  header{padding:32px 0 24px}
  body{font-size:14px}
- a{grid-template-columns:32% 1fr;gap:16px;padding:16px 0}
+ main{display:block;border-bottom:1px solid #bbbcb1}
+ a{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:14px;padding:16px 0;border-bottom:0}
+ a>div{margin:0}a b{margin-top:8px;font-size:13px}
  a>span{display:none}
  h2{margin:0 0 4px}
  h2:after{content:" →";font-size:18px}
- img{height:132px}
+ img{height:154px}
  small,footer{font-size:12px}
 }
 </style>
 </head>
 <body>
 <header>
+ <strong>원페이지공작소</strong>
  <h1>동네 가게 홈페이지 견본</h1>
- <p>가게를 골라 손님처럼 예약해 보세요. 상호와 주소, 가격은 모두 예시입니다.<br>전화나 예약은 실제로 연결되지 않습니다.</p>
+ <p>가게를 골라 가격을 확인하고 예약 버튼을 눌러 보세요.<br>상호와 주소, 가격은 예시입니다. 실제 전화나 예약으로 연결되지 않아요.</p>
 </header>
 <main>
  <a href="bakery.html">
   <img src="img/bakery-oven.jpg" alt="">
-  <div><small>동네 빵집</small><h2>밀과 오븐</h2><p>빵 나오는 시간표와 케이크 크기별 가격을 한눈에 볼 수 있어요.</p></div>
+  <div><small>동네 빵집</small><h2>밀과 오븐</h2><p>첫 빵부터 오후 식빵까지, 빵 나오는 시간과 가격을 확인하세요.</p>
+   <b>케이크 금액 계산하기</b></div>
   <span aria-hidden="true">→</span>
  </a>
  <a href="hair.html">
   <img src="img/hair-chair.jpg" alt="">
-  <div><small>1인 미용실</small><h2>결 헤어</h2><p>커트, 펌, 염색에 걸리는 시간과 기장별 요금을 비교해 보세요.</p></div>
+  <div><small>1인 미용실</small><h2>결 헤어</h2><p>커트, 펌, 염색에 걸리는 시간과 기장별 요금을 비교해 보세요.</p>
+   <b>기장별 요금 비교하기</b></div>
   <span aria-hidden="true">→</span>
  </a>
  <a href="pilates.html">
   <img src="img/pilates-studio.jpg" alt="">
-  <div><small>기구 필라테스</small><h2>숨 필라테스</h2><p>요일과 수업을 고르면 체험 신청서에 시간과 금액이 표시됩니다.</p></div>
+  <div><small>기구 필라테스</small><h2>숨 필라테스</h2><p>요일과 수업을 고르면 체험 신청서에 시간과 금액이 표시됩니다.</p>
+   <b>체험 시간 고르기</b></div>
   <span aria-hidden="true">→</span>
  </a>
 </main>
-<footer>모든 견본에서 예약, 전화, 길찾기 버튼을 눌러 보실 수 있습니다. 사진 제공 Unsplash</footer>
+<footer>원페이지공작소 · 동네 가게 제작 견본 &nbsp; / &nbsp; 사진 Unsplash</footer>
 </body>
 </html>

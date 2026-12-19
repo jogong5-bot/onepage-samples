@@ -5,14 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>결 헤어 — 1인 미용실 견본</title>
 <meta name="description" content="결 헤어의 시술별 가격과 소요 시간, 예약 방법을 확인하세요. 실제 매장이 아닌 견본입니다.">
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" rel="stylesheet">
 <style>
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"SUIT";src:url(https://cdn.jsdelivr.net/gh/sunn-us/SUIT@2.0.3/fonts/variable/woff2/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
 *{box-sizing:border-box}
 html{-webkit-tap-highlight-color:transparent;scroll-padding:24px 0 95px}
-body{margin:0;font:16px/1.65 Pretendard,sans-serif;letter-spacing:-.035em;color:#191917;word-break:keep-all;background:#fdfdfc}
+body{margin:0;font:16px/1.65 SUIT,sans-serif;letter-spacing:-.035em;color:#191917;word-break:keep-all;background:#fdfdfc}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 button{border:0;background:none;font:inherit;letter-spacing:inherit;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #547896;outline-offset:3px}
@@ -24,16 +22,17 @@ nav,.logo,.line,.intro,.heading,.bar,.more,.book,.tabs,footer{display:flex;align
 nav,.line,.intro,.heading,footer{justify-content:space-between}
 nav{height:82px;border-bottom:1px solid;gap:3vw;font-size:15px;font-weight:500}
 nav a,.more{padding:10px 0}
-.logo{margin-right:auto;font:700 31px/1 'Gmarket Sans',sans-serif;letter-spacing:-.09em;gap:9px}
+.logo{margin-right:auto;font:700 31px/1 SUIT,sans-serif;letter-spacing:-.055em;gap:9px}
 .logo svg{width:43px}
 .book{gap:12px;background:#191917;color:#fff;padding:12px 22px;font-weight:500;justify-content:center}
 .book:hover{background:#42423f}
 .jump:hover{color:#545452}
 .more{gap:10px;width:fit-content;text-decoration:underline;text-underline-offset:6px;font-weight:500}
-.more:after,.book:after{content:"↗";font:1.3em/1 Pretendard,sans-serif}
+.more:after,.book:after{content:"↗";font:1.3em/1 SUIT,sans-serif}
 nav a:not(.logo,.book):hover,.more:hover{color:#666}
 .hero{display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:32px;margin-top:40px}
-h1{font:700 clamp(36px,4.8vw,74px)/1.35 "Gmarket Sans",sans-serif;letter-spacing:-.065em}
+h1{font:520 clamp(36px,4.65vw,74px)/1.25 SUIT,sans-serif;letter-spacing:-.055em}
+.hero small{display:block;font-size:15px;font-weight:650;margin-bottom:9px;letter-spacing:.01em}
 .jump{display:flex;align-items:center;gap:24px;border-bottom:1px solid;padding:12px 0;font-size:18px;font-weight:500}
 .jump svg{width:20px}
 .cover{display:grid;grid-template-columns:1fr 2fr;gap:12px;grid-column:1/-1}
@@ -41,8 +40,8 @@ h1{font:700 clamp(36px,4.8vw,74px)/1.35 "Gmarket Sans",sans-serif;letter-spacing
 .cover img+img{object-position:50% 46%}
 .intro{grid-column:1/-1;margin-top:-12px;font-size:16px;gap:24px}
 .intro span{flex:none;font-size:15px;color:#5f5f59}
-section{margin-top:clamp(90px,9vw,146px)}
-h2{font-size:clamp(30px,3vw,48px);line-height:1.32;letter-spacing:-.075em;font-weight:500}
+section{margin-top:clamp(78px,7vw,112px)}
+h2{font-size:clamp(30px,3vw,48px);line-height:1.32;letter-spacing:-.055em;font-weight:640}
 .heading{margin-bottom:32px;gap:10px}
 .price-grid{display:grid;grid-template-columns:39% 1fr;gap:6%}
 .shot{position:relative}
@@ -62,7 +61,18 @@ input{margin:0;accent-color:#191917;width:19px;height:19px;font-family:inherit}
 .gallery{display:grid;grid-template-columns:1fr 1.24fr 1fr;gap:2%;align-items:center}
 .gallery img{aspect-ratio:4/5}
 .gallery figure:first-child img{object-position:50% 100%}
-.gallery figcaption{margin-top:11px;font-size:15px}
+.gallery figcaption{margin-top:14px;font-size:15px}
+.gallery b{display:block;font-size:19px}
+.gallery a{display:inline-block;padding:10px 0;text-decoration:underline;text-underline-offset:5px}
+.gallery p{color:#5f5f59;margin-top:4px}
+.consult{display:grid;grid-template-columns:39% 1fr;gap:6%;background:#efefec;padding:40px}
+.consult ol{list-style:decimal-leading-zero;margin:14px 0 0;padding-left:25px}
+.consult li{padding:5px}
+.consult li::marker{color:#666660;font-size:14px}
+details{border-bottom:1px solid #c9c9c6}
+summary{font-size:18px;font-weight:650;cursor:pointer;padding:14px 0}
+details p{color:#494946;padding-bottom:16px}
+footer a{white-space:nowrap}footer span{margin-right:auto}
 #info{border-top:1px solid;padding-top:46px;display:grid;grid-template-columns:1fr 26% 1fr;gap:5%;align-items:center}
 #info h2{font-size:clamp(28px,2.35vw,38px);margin-bottom:24px}
 #info p{color:#50504d;margin:15px 0}
@@ -92,8 +102,9 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
  nav .book{display:none}
  .logo{font-size:23px;gap:5px}
  .logo svg{width:30px}
+ .hero small{font-size:13px;margin-bottom:5px}
  .hero{grid-template-columns:100%;row-gap:18px;margin-top:30px}
- h1{font-size:8vw;letter-spacing:-.085em}
+ h1{font-size:8vw;letter-spacing:-.055em}
  .cover{grid-template-columns:36% 1fr;gap:6px}
  .cover img{height:clamp(200px,32svh,70vw)}
  .intro{margin:0;font-size:clamp(14px,3.8vw,17px)}
@@ -114,7 +125,10 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
  .gallery figure:nth-child(2){grid-column:2;grid-row:1/3;align-self:center}
  .gallery figure:nth-child(2) img{aspect-ratio:2/3}
  .gallery figure:last-child{margin-top:22px}
- .gallery figcaption{font-size:13px;margin-top:5px}
+ .gallery figcaption{font-size:13px;margin-top:7px}
+ .gallery b{font-size:16px}.gallery a{min-height:44px}
+ .consult{display:block;padding:24px 16px;font-size:14px}
+ .consult ol{margin:8px 0 12px}.consult h2{font-size:24px}summary{font-size:16px}
  #info{grid-template-columns:34% 1fr;gap:32px 5%;font-size:14px;padding-top:30px}
  #info img{grid-row:1;align-self:stretch;height:100%;min-height:220px;aspect-ratio:auto;object-position:12% 50%}
  #info h2{font-size:24px;margin-bottom:12px}
@@ -151,10 +165,11 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
 </nav>
 <main>
 <header class="hero">
-  <h1>한 번에 한 분만 모십니다</h1>
+  <div><small>버들역 1번 출구 앞 &nbsp; / &nbsp; 1인 미용실</small>
+  <h1>한 번에 한 분만 모십니다</h1></div>
   <a class="jump" href="#price">가격과 소요 시간<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 1v21M3 13l9 9 9-9"/></svg></a>
   <div class="cover"><img src="img/hair-curl.jpg" alt="아이론으로 머리 끝을 말아 주는 손"><img src="img/hair-chair.jpg" alt="창가에 놓인 검은 미용 의자 한 개와 이동식 도구대" fetchpriority="high"></div>
-  <div class="intro"><p>상담부터 샴푸, 드라이까지 원장이 직접 맡아요.</p><span>버들역 1번 출구 · 월요일 휴무</span></div>
+  <div class="intro"><p>상담부터 샴푸, 드라이까지 원장이 직접 맡아요.</p><span>화~토 10:00~20:00 &nbsp;일 11:00~17:00 &nbsp;월 휴무</span></div>
 </header>
 <section id="price">
   <div class="heading"><h2>시술과 가격</h2><button class="more" data-link="naver">네이버에서 빈 시간 확인</button></div>
@@ -194,30 +209,39 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
 <section id="styles">
   <div class="heading"><h2>스타일 기록</h2><button class="more" data-link="instagram">인스타그램에서 보기</button></div>
   <div class="gallery">
-    <figure><img src="img/hair-straight.jpg" alt="끝선을 일자로 다듬은 갈색 단발 뒷모습"><figcaption>턱선 단발</figcaption></figure>
-    <figure><img src="img/hair-waves.jpg" alt="긴 머리에 굵은 웨이브를 넣은 뒷모습"><figcaption>긴 머리 웨이브펌</figcaption></figure>
-    <figure><img src="img/hair-brown.jpg" alt="갈색 머리 안쪽에 밝은 금발이 보이는 뒷모습"><figcaption>브라운 포인트 염색</figcaption></figure>
+    <figure><img src="img/hair-straight.jpg" alt="끝선을 일자로 다듬은 갈색 단발 뒷모습"><figcaption><b>턱선 단발</b><p>끝을 일자로 잘라 단정한 선을 살려요.</p><a href="#price" data-style="cut">커트 가격 보기 ↗</a></figcaption></figure>
+    <figure><img src="img/hair-waves.jpg" alt="긴 머리에 굵은 웨이브를 넣은 뒷모습"><figcaption><b>긴 머리 웨이브펌</b><p>귀 아래부터 굵게 말아 길이를 살려요.</p><a href="#price" data-style="perm">펌 가격 보기 ↗</a></figcaption></figure>
+    <figure><img src="img/hair-brown.jpg" alt="갈색 머리 안쪽에 밝은 금발이 보이는 뒷모습"><figcaption><b>브라운 포인트 염색</b><p>안쪽만 밝게 물들여 묶을 때 색이 보여요.</p><a href="#price" data-style="color">염색 가격 보기 ↗</a></figcaption></figure>
   </div>
+</section>
+<section class="consult">
+ <div><h2>예약 순서</h2>
+ <ol><li>스타일 사진으로 상담하기</li><li>시술과 예상 소요 시간 확인하기</li><li>네이버에서 날짜와 시간 고르기</li></ol></div>
+ <div>
+  <details open><summary>머리가 길면 얼마가 추가되나요?</summary><p>어깨 아래로 내려오는 머리는 볼륨 매직과 전체 염색에 각각 2만 원이 더 들어요. 커트는 길이에 따라 가격이 달라지지 않아요.</p></details>
+  <details><summary>커트와 다운펌을 같이 받으면 얼마인가요?</summary><p>남성 커트 2만 원과 다운펌 2만 5천 원에서 1만 원을 빼면 총 3만 5천 원이에요.</p></details>
+  <details><summary>예약을 바꾸려면 어떻게 하나요?</summary><p>변경이나 취소는 방문 하루 전까지 네이버 예약에서 신청하거나 카톡으로 연락해 주세요.</p></details>
+ </div>
 </section>
 <section id="info">
   <div>
     <h2>예약 전 상담</h2>
     <p>지금 머리와 원하는 스타일 사진을 카톡으로 보내 주세요. 최근에 펌이나 탈색을 하셨다면 언제 받으셨는지도 알려 주세요.</p>
-    <p>변경·취소는 하루 전까지 네이버 예약이나 카톡으로 부탁드려요.</p>
+
     <button class="more" data-link="kakao">카톡으로 사진 상담</button>
     <button class="book" data-link="naver">네이버 예약</button>
   </div>
   <img src="img/hair-dryer.jpg" alt="둥근 거울 아래 드라이어와 고데기가 놓인 자리">
   <div class="location">
     <h2>영업시간과 위치</h2>
-    <dl><dt>화 – 토</dt><dd>10:00 – 20:00</dd><dt>일요일</dt><dd>11:00 – 17:00</dd><dt>월요일</dt><dd>정기 휴무</dd></dl>
+    <dl><dt>화 ~ 토</dt><dd>10:00 ~ 20:00</dd><dt>일요일</dt><dd>11:00 ~ 17:00</dd><dt>월요일</dt><dd>정기 휴무</dd></dl>
     <p class="address">버들마을 은행나무길 34, 2층<br>버들역 1번 출구 앞 건물입니다.<br>건물 뒤 공영주차장 1시간 지원</p>
     <button class="more" data-link="map">네이버 지도로 길찾기</button>
     <button class="more" data-link="phone">전화 010-0000-0000</button>
   </div>
 </section>
 </main>
-<footer><span>결 헤어 (견본) · 상호와 주소, 가격은 예시입니다 · 사진 Unsplash</span><a href="#top">맨 위로 ↑</a></footer>
+<footer><span>결 헤어 (견본) · 상호와 주소, 가격은 예시입니다 · 사진 Unsplash</span><a href="index.html">견본 모음</a><a href="#top">맨 위로 ↑</a></footer>
 </div>
 <div class="bar"><button data-link="phone">전화</button><button data-link="kakao">카톡 상담</button><button data-link="map">길찾기</button><button class="book" data-link="naver">네이버 예약</button></div>
 <div class="toast" role="status"></div>
@@ -251,6 +275,9 @@ tabs.forEach((tab, index) => {
     target.focus();
     selectTab(target);
   });
+});
+document.querySelectorAll('[data-style]').forEach(link => {
+  link.addEventListener('click', () => selectTab(document.getElementById('t-' + link.dataset.style)));
 });
 const lengthOption = document.querySelector('#long');
 function updatePrices() {

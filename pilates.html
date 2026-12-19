@@ -5,15 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>숨 필라테스 | 첫 체험과 수업 시간표 · 견본</title>
 <meta name="description" content="숨 필라테스의 요일별 시간표와 첫 체험 신청을 살펴보는 견본입니다.">
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" rel="stylesheet">
 <style>
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"Wanted Sans";src:url(https://cdn.jsdelivr.net/npm/wanted-sans@1.0.3/fonts/webfonts/variable/complete/woff2/WantedSansVariable.woff2) format("woff2");font-weight:400 1000;font-display:swap}
 
 :root{--ink:#203932;--green:#32634f;--light:#eaf1e9;--muted:#586b61;--line:#dbe2d9;--ivory:#fcfcf8}
 *{box-sizing:border-box}
 html{-webkit-tap-highlight-color:transparent;scroll-padding-top:20px}
-body{margin:0;background:var(--ivory);color:var(--ink);font:500 16px/1.6 Pretendard,sans-serif;letter-spacing:-.035em;word-break:keep-all}
+body{margin:0;background:var(--ivory);color:var(--ink);font:500 16px/1.6 "Wanted Sans",sans-serif;letter-spacing:-.035em;word-break:keep-all}
 h1,h2,h3,p,figure,dl,dd{margin:0}
 a,button,input{color:inherit;font:inherit;letter-spacing:inherit}
 a{text-decoration:none}
@@ -29,7 +27,7 @@ header,nav,.brand,.ask,.flex,.primary,.route,.place{display:flex;align-items:cen
 header,.flex{justify-content:space-between}
 header{height:86px}
 .brand{gap:11px;font-size:19px;font-weight:800;letter-spacing:.01em}
-.brand b{font-family:"Gmarket Sans",sans-serif;font-weight:700;letter-spacing:-.09em;font-size:36px;line-height:1;color:var(--green)}
+.brand b{font-family:"Wanted Sans",sans-serif;font-weight:700;letter-spacing:-.045em;font-size:36px;line-height:1;color:var(--green)}
 nav{gap:36px;font-weight:700;font-size:15px}
 nav a{padding:10px 0}
 .ask,.route{border:1px solid #a4baaa;gap:8px;justify-content:center;padding:11px 18px;font-weight:700;font-size:14px;border-radius:3px}
@@ -41,7 +39,7 @@ nav a{padding:10px 0}
 .studio p{margin-top:8px;color:#445d4d;font-size:17px}
 .panel{padding:8px 0}
 .kicker{font-size:14px;font-weight:800;color:var(--green);margin-bottom:6px;letter-spacing:.02em}
-h1,h2{font-family:"Gmarket Sans",sans-serif;font-weight:700;font-size:clamp(28px,3vw,38px);letter-spacing:-.063em;line-height:1.32}
+h1,h2{font-family:"Wanted Sans",sans-serif;font-weight:700;font-size:clamp(28px,3vw,38px);letter-spacing:-.045em;line-height:1.32}
 h1{color:#224d3d;font-size:clamp(24px,2.8vw,36px)}
 p{color:var(--muted)}
 .benefit{margin-top:7px;font-size:15px}
@@ -51,7 +49,7 @@ p{color:var(--muted)}
 .days [aria-pressed=true],.primary{color:white;background:var(--green);border-color:var(--green)}
 #times{margin:16px 0 20px}
 .slot{display:grid;grid-template-columns:1.05fr 2fr auto;align-items:center;text-align:left;width:100%;height:53px;padding:0 16px;border-bottom:1px solid #becfc2}
-.slot strong{font:600 18px Pretendard,sans-serif;letter-spacing:.01em}
+.slot strong{font:600 18px "Wanted Sans",sans-serif;letter-spacing:.01em}
 .slot[aria-pressed=true]{background:#fff;border-color:#6e927a;color:#254f3d;font-weight:700}
 .slot:disabled{color:#5d6c63}
 .slot small{font-size:13px}
@@ -71,20 +69,26 @@ h3{font-size:20px;font-weight:800}
 .prices b{font-size:18px}
 .prices small{font-weight:500;font-size:13px}
 .guide{display:grid;grid-template-columns:46% 1fr;gap:6%}
-.coach{border-left:2px solid var(--green);padding-left:20px;margin-top:24px;max-width:380px}
-.coach p{margin-bottom:12px}
-.coach b{font-size:14px}
+.steps{margin:22px 0 0;list-style:none;counter-reset:step;padding:0}
+.steps li{position:relative;padding:0 0 18px 42px;counter-increment:step}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;line-height:30px;width:30px;text-align:center;background:var(--light);color:var(--green);border-radius:50%;font-weight:800}
+.steps p{font-size:15px;margin-top:4px}
+.studio{position:relative}
+.studio a{position:absolute;top:16px;left:16px;padding:9px 14px;background:var(--ivory);color:var(--green);font-size:14px;font-weight:700}
+.studio a:hover{text-decoration:underline}
+.visit figure{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;align-content:center}
+.visit figcaption{grid-column:1/-1;font-size:14px;color:var(--muted)}
 details{padding:18px 0}
 summary{list-style:none;display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:18px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font:24px Pretendard,sans-serif;color:var(--green)}
+summary:after{content:"+";font:24px "Wanted Sans",sans-serif;color:var(--green)}
 details[open] summary:after{content:"−"}
 details p{padding:10px 24px 0 0}
 .visit{display:grid;grid-template-columns:46% 1fr;gap:6%;padding:72px 0}
 dl{display:grid;grid-template-columns:62px 1fr;row-gap:16px;margin:24px 0}
 dt{font-weight:800}
 dd{color:var(--muted)}
-.visit img{height:100%;max-height:350px;object-position:center 63%}
+.visit img{height:318px;object-position:center 63%}
 .routes{display:flex;gap:8px;flex-wrap:wrap}
 footer{background:#e7ede2;color:#506359;font-size:13px;padding:32px 0}
 footer a{text-decoration:underline;text-underline-offset:4px;padding:12px 0}
@@ -94,7 +98,7 @@ dialog h2{font-size:24px}
 dialog p{margin:16px 0}
 dialog label{display:block;font-size:14px;font-weight:700;margin:15px 0}
 input{display:block;width:100%;border:1px solid #aabbaa;border-radius:3px;padding:10px 12px;font-size:16px;margin-top:4px}
-.close{font:28px Pretendard,sans-serif;width:40px;height:40px}
+.close{font:28px "Wanted Sans",sans-serif;width:40px;height:40px}
 #choice{background:var(--light);padding:12px;border-radius:3px;text-align:center}
 #notice{font-size:14px}
 body:has(dialog[open]){overflow:hidden}
@@ -117,7 +121,7 @@ nav{font-size:14px;gap:16px}.ask{padding:9px 12px}
 .studio img{height:355px}.studio p{font-size:15px}
 .classes{grid-template-columns:42% 1fr}.classes img{aspect-ratio:.85}
 .guide,.visit{grid-template-columns:1fr;gap:26px}
-.coach{max-width:none}
+.steps li:last-child{padding-bottom:0}
 }
 @media(max-width:720px){
 .wrap{width:min(92%,540px)}
@@ -146,7 +150,9 @@ h1{font-size:clamp(21px,6.6vw,28px)}.benefit{font-size:14px;margin-top:4px}
 .note{font-size:12px;margin-top:10px}
 .block,.visit{padding:46px 0}.heading{display:block;margin-bottom:22px}.heading p{margin-top:6px;font-size:14px}
 .classes{display:block}.classes img{aspect-ratio:1.55}
-.visit img{height:min(54vw,260px);grid-row:1}
+.visit figure{grid-row:1}.visit img{height:min(54vw,260px)}
+.studio a{top:auto;bottom:10px;left:5%;font-size:13px;padding:7px 12px}
+.steps p{font-size:14px}
 .prices article{padding:16px 0}h3{font-size:17px}.prices b{font-size:16px}.prices p,details p,dl{font-size:14px}
 summary{font-size:16px}details{padding:14px 0}
 .route{padding:12px;flex:auto}.route.mobile{width:100%}footer .flex{display:block}footer a{display:inline-block}
@@ -180,13 +186,14 @@ header{height:60px}.booking{padding:16px 0 25px}
   <div class="wrap layout">
     <figure class="studio">
       <img src="img/pilates-studio.jpg" alt="큰 창 옆에 나무 기구를 나란히 놓은 숨 필라테스 수업실">
+      <a href="#visit">솔길역에서 도보 3분 ↘</a>
       <figcaption>
-        <div class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>솔길역 2번 출구에서 걸어서 3분</div>
+        <div class="place">월–금 07:00–22:00　토 09:00–14:00</div>
         <p>소그룹은 네 분까지 받아요.<br>기구는 한 분에 한 대씩 써요.</p>
       </figcaption>
     </figure>
     <div class="panel">
-      <div class="kicker">첫 체험 시간표</div>
+      <div class="kicker">첫 체험 시간표　/　개인 또는 4인 소그룹</div>
       <h1 id="title">소그룹 체험 50분 · 2만 원</h1>
       <p class="benefit">정규 수업에 등록하면 체험비를 빼 드려요.</p>
       <div class="prompt">희망 요일과 시간</div>
@@ -211,13 +218,15 @@ header{height:60px}.booking{padding:16px 0 25px}
 <section class="wrap block guide" id="guide">
   <div>
     <h2>처음 오시는 날</h2>
-    <div class="coach">
-      <p>수업 10분 전에 와 주세요. 먼저 기구에 누워 발을 어디에 둘지, 스프링 강도는 어느 정도가 편한지 같이 맞춰 봐요.</p>
-      <b>이봄 강사</b>
-    </div>
+    <ol class="steps">
+      <li><b>희망 시간 신청</b><p>시간표에서 요일과 수업을 고른 뒤 이름과 연락처를 남겨 주세요.</p></li>
+      <li><b>일정 확인</b><p>신청하신 시간에 수업이 가능한지 확인하고 연락드려요.</p></li>
+      <li><b>수업 10분 전 도착</b><p>옷을 갈아입고 기구에 누워 발 위치와 스프링 강도를 함께 맞춰요.</p></li>
+    </ol>
   </div>
   <div>
     <details open><summary>체험할 때 뭘 가져가면 되나요?</summary><p>움직이기 편한 옷만 챙겨 오세요. 첫 체험 때는 미끄럼 방지 양말을 드려요.</p></details>
+    <details><summary>개인 수업도 체험할 수 있나요?</summary><p>시간표에서 ‘개인’을 고르면 50분에 3만 원이에요. 소그룹은 50분에 2만 원이에요.</p></details>
     <details><summary>탈의실과 샤워실이 있나요?</summary><p>탈의실에 개인 사물함이 있고 샤워실은 한 칸이에요. 수건은 데스크에서 드립니다.</p></details>
     <details><summary>수업에 못 가면 어떻게 하나요?</summary><p>시작 6시간 전까지 카카오톡으로 알려 주시면 수업 횟수가 차감되지 않아요.</p></details>
     <details><summary>이용권을 잠시 멈출 수 있나요?</summary><p>소그룹 8회권은 한 번만 쉬어 갈 수 있어요. 최대 2주까지 쉬는 만큼 이용 기간이 늘어나요.</p></details>
@@ -235,12 +244,16 @@ header{height:60px}.booking{padding:16px 0 25px}
     <button class="route mobile" data-info="talk">체험 가능 시간 문의</button>
     </div>
   </div>
-  <img src="img/pilates-pair.jpg" alt="거울 앞에 나란히 놓인 나무 리포머 두 대">
+  <figure>
+    <img src="img/pilates-pair.jpg" alt="거울 앞에 나란히 놓인 나무 리포머 두 대">
+    <img src="img/pilates-reformer.jpg" alt="창가 리포머에서 기구를 사용하는 모습">
+    <figcaption>수업실 · 거울 앞 리포머와 창가 운동 공간</figcaption>
+  </figure>
 </section>
 </main>
 <footer><div class="wrap flex">
 <div>숨 필라테스 (견본) · 대표 이봄 · 010-0000-0000<br>상호와 주소, 가격은 예시입니다 · 사진 Unsplash</div>
-<a href="#booking">체험 시간표로 돌아가기 ↑</a>
+<a href="index.html">견본 모음</a>　<a href="#booking">체험 시간표로 돌아가기 ↑</a>
 </div></footer>
 <div class="bar"><button data-info="tel">전화</button><button data-info="map">길찾기</button><a href="#booking">체험 시간표 ↑</a></div>
 <dialog id="trial" aria-labelledby="formtitle">

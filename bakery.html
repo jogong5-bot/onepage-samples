@@ -5,20 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>밀과 오븐 | 빵 나오는 시간과 케이크 예약 · 견본</title>
 <meta name="description" content="동네 빵집 밀과 오븐의 빵 시간표와 케이크 예약 견본 페이지입니다.">
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" rel="stylesheet">
 <style>
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"S-Core Dream";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-4Regular.woff) format("woff");font-weight:400;font-display:swap}
-@font-face{font-family:"S-Core Dream";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-5Medium.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"S-Core Dream";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-6Bold.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"SB Aggro";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroM.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"MaruBuri";src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"SUIT";src:url(https://cdn.jsdelivr.net/gh/sunn-us/SUIT@2.0.3/fonts/variable/woff2/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
 *{box-sizing:border-box}
 html{--menu:72px;scroll-padding-top:var(--menu);-webkit-tap-highlight-color:transparent;scroll-padding-bottom:84px}
-body{--red:#943c25;--line:#d8c7ac;--paper:#fff9ec;--serif:"Gmarket Sans",sans-serif;margin:0;background:var(--paper);color:#432a1d;font:16px/1.65 "S-Core Dream",sans-serif;word-break:keep-all;letter-spacing:-.025em}
+body{--red:#943c25;--line:#d8c7ac;--paper:#fff9ec;--serif:MaruBuri,serif;margin:0;background:var(--paper);color:#432a1d;font:16px/1.65 SUIT,sans-serif;word-break:keep-all;letter-spacing:-.025em}
 h1,h2,p,figure,dl,dd{margin:0}
-h1,h2,nav,.jump,.sum,dt{font-family:var(--serif);font-weight:bold}
+h1,h2,.brand,.jump,.sum{font-family:var(--serif);font-weight:bold}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 button{font:inherit;background:none;border:0;padding:0}
 a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
@@ -26,33 +21,48 @@ img{display:block;width:100%;height:auto}
 .demo{text-align:center;font-size:13px;background:#f5e9d2;padding:6px 10px}
 nav,.wrap,footer{width:min(1100px,88%);margin:auto}
 .menu{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:1px solid var(--line)}
-nav{display:flex;gap:40px;align-items:center;font-size:18px;height:var(--menu)}
+nav{font-weight:650;display:flex;gap:40px;align-items:center;font-size:18px;height:var(--menu)}
 nav .brand{margin-right:auto;font-size:22px;color:var(--red)}
 nav a{padding-block:10px}
 header{display:grid;grid-template-columns:46% 54%;align-items:center;background:#28170f;color:var(--paper)}
 header>img{grid-column:2;grid-row:1;height:clamp(420px,39vw,600px);object-fit:cover;object-position:50% 77%}
 .sign{grid-area:1/1;padding:40px 8px 40px min(16vw,max(6vw,50vw - 550px))}
-h1{font-size:clamp(48px,5vw,78px);font-weight:400;line-height:1.3;letter-spacing:-.055em}
-.sign p{margin:20px 0 36px;font-size:clamp(17px,1.45vw,21px)}
+h1{font-size:clamp(48px,5vw,78px);font-weight:700;line-height:1.3;letter-spacing:-.055em}
+.sign p{margin:16px 0 28px;font-size:clamp(17px,1.45vw,21px)}
 .sign small{display:block;margin-top:4px;color:#efd0ab;font-size:16px}
+.sign address{font:600 15px SUIT,sans-serif;color:#efd0ab;margin-bottom:14px}
 .jump{display:inline-flex;align-items:center;gap:0;border-bottom:1px solid;padding:8px 0;font-size:18px}
 .jump:hover{text-decoration:none;color:#efd0ab}
 .jump span{margin-right:.25em}.jump:after{content:"↓";margin-left:16px}
 .wrap{display:grid;grid-template-columns:43% 1fr;gap:8%;padding:76px 0;align-items:center}
 h2{font-size:clamp(32px,3vw,46px);letter-spacing:-.055em;line-height:1.3;margin-bottom:14px}
-.hand{font:26px/1.2 "SB Aggro",sans-serif;color:var(--red)}
+.hand{font:700 23px/1.2 var(--serif);color:var(--red)}
 #oven figure img{aspect-ratio:1/1.04;object-fit:cover;object-position:34%}
 figcaption{margin-top:12px;text-align:center}
 dl,.choices{margin-top:25px;border-block:3px double #8c664c}
 .batch{display:grid;grid-template-columns:27% 1fr;align-items:baseline;padding:13px 0}
 .batch+.batch{border-top:1px dashed var(--line)}
-dt{font:500 22px "S-Core Dream",sans-serif;color:var(--red);line-height:1.3;font-variant-numeric:tabular-nums}
-dt span{display:block;font:500 14px/1.8 "S-Core Dream",sans-serif}
+dt{font:500 22px SUIT,sans-serif;color:var(--red);line-height:1.3;font-variant-numeric:tabular-nums}
+dt span{display:block;font:500 14px/1.8 SUIT,sans-serif}
 dd p,.choices label,.sum{display:flex;gap:8px;align-items:center}
 dd p+p{margin-top:4px}
 dd p:after{content:"";flex:auto;border-bottom:1px dotted var(--line);margin-top:7px}
 dd span{order:1;white-space:nowrap}
 .note{font-size:15px;color:#74523f;margin-top:16px}
+.breads,.order{width:min(1100px,88%);margin:auto}
+.breads{display:grid;grid-template-columns:1fr 1fr;gap:4%;padding:0 0 64px}
+.breads article{display:flex;gap:22px;align-items:center;border-block:1px solid var(--line);padding:18px 0}
+.breads img{width:39%;aspect-ratio:1.25;object-fit:cover}
+.breads b{font-size:19px}.breads time{display:block;color:var(--red);font-weight:700}
+.breads p{font-size:15px;color:#74523f;margin-top:4px}
+.order{display:grid;grid-template-columns:43% 1fr;gap:8%;padding:54px 0;border-bottom:1px solid var(--line)}
+.order ol{padding-left:1.35em;margin:0}
+.order li{padding:4px}.order li::marker{color:var(--red);font-weight:700}
+details{border-bottom:1px dashed var(--line)}
+summary{cursor:pointer;font-weight:700;padding:14px 0}
+details p{padding-bottom:14px}
+.path{display:flex;align-items:center;font-size:14px;background:#f5e9d2;color:#713320;padding:16px;margin-top:18px;font-weight:700}
+.path i{flex:1;border-top:1px dashed;margin-inline:8px}
 #cake{background:#f8e9db;border-block:1px solid #e8d6c4}
 #cake .wrap{grid-template-columns:1fr 46%;gap:7%}
 #cake figure{grid-column:2;grid-row:1}
@@ -63,6 +73,7 @@ dd span{order:1;white-space:nowrap}
 input{accent-color:var(--red);width:18px;height:18px;margin:0 4px 0 0;font-family:inherit}
 .choices b{margin-left:auto;font-weight:500}
 .sum{justify-content:space-between;font-size:20px;margin:16px 0}
+.sum small{font:650 14px SUIT,sans-serif;margin-right:auto;color:#74523f}
 output{color:var(--red);font-size:26px}
 .action{display:block;width:100%;background:var(--red);color:white;font-weight:500;padding:14px;border-radius:3px}
 .call{display:block;margin:10px auto 0;padding:8px}
@@ -96,11 +107,17 @@ nav .brand{margin-right:0;font-size:clamp(16px,4.7vw,20px)}
 nav a{display:flex;align-items:center;min-height:44px}
 header{display:flex;flex-direction:column}
 header>img{height:clamp(208px,57vw,320px);object-position:50% 75%}
+.sign address{grid-column:1/-1;margin:0;font-size:13px}
+.breads,.order{width:min(90%,525px);display:block;padding:0 0 38px}
+.breads article{gap:14px;padding:14px 0}.breads article+article{border-top:0}
+.breads img{width:34%;aspect-ratio:1}
+.breads b{font-size:17px}.breads p,.breads time{font-size:14px}
+.order{padding-top:38px}.order ol{margin-bottom:16px}
 .sign{order:-1;width:min(90%,525px);padding:24px 0 20px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px}
 h1{font-size:clamp(34px,9.5vw,48px)}
 .sign p{grid-column:1/-1;margin:0;font-size:16px}
 .sign small{display:inline;font-size:14px;margin-left:12px}
-.jump{grid-column:2;grid-row:1;font-size:15px;padding:8px 0;gap:8px}
+.jump{grid-column:2;grid-row:2;font-size:15px;padding:8px 0;gap:8px}
 .jump span{display:none}.jump:after{margin:0}
 .wrap,#cake .wrap{display:flex;flex-direction:column;gap:32px;padding:46px 0;align-items:stretch}
 #oven figure{order:2}
@@ -134,9 +151,10 @@ footer a+span{display:block}
 <header>
  <img src="img/bakery-oven.jpg" alt="오븐 안에서 노릇하게 구워지는 크루아상" fetchpriority="high">
  <div class="sign">
+  <address>느티역 3번 출구 · 꽃집 옆 골목</address>
   <h1>밀과 오븐</h1>
-  <p>첫 빵　화–금 8시 · 주말 9시<small>월요일 휴무</small></p>
-  <a class="jump" href="#oven"><span>빵</span>시간표 보기</a>
+  <p>첫 빵 &nbsp;화~금 8시 · 주말 9시<small>월요일 휴무</small></p>
+  <a class="jump" href="#oven"><span>빵 나오는</span>시간표 보기</a>
  </div>
 </header>
 <main>
@@ -157,6 +175,10 @@ footer a+span{display:block}
   <p class="note">저녁 6시부터 남은 빵은 20% 할인해요. 케이크는 제외예요.</p>
  </div>
 </section>
+<div class="breads">
+ <article><img src="img/bakery-rye.jpg" alt="덧가루를 뿌린 둥근 호밀빵"><div><time>10:30</time><b>호밀 깜파뉴 · 7,500원</b><p>단단한 껍질과 구수한 속살. 얇게 썰어 치즈와 곁들여 보세요.</p></div></article>
+ <article><img src="img/bakery-loaf.jpg" alt="도톰하게 썬 식빵"><div><time>15:30</time><b>우유 식빵 · 5,500원</b><p>결이 부드러워요. 두껍게 잘라 토스트로 드셔 보세요.</p></div></article>
+</div>
 <section id="cake"><div class="wrap">
  <figure>
   <img src="img/bakery-candle.jpg" width="1000" height="1498" alt="나무 테이블 위에 금빛 초 하나를 꽂은 딸기 생크림 케이크">
@@ -171,28 +193,41 @@ footer a+span{display:block}
    <label><input type="radio" name="cake" value="36000"><span>얼그레이 무화과 1호</span><b>36,000원</b></label>
    <label><input type="checkbox" id="letter" value="3000">받침에 문구 추가<b>+3,000원</b></label>
   </div>
-  <div class="sum">예상 금액 <output>32,000원</output></div>
+  <div class="sum">예상 금액 <small id="options">1호</small><output>32,000원</output></div>
   <button class="action" data-kind="kakao">카카오톡으로 예약하기</button>
   <button class="call" data-kind="tel">전화 예약 &nbsp; 010-0000-0000</button>
-  <p class="note">찾으실 날짜와 시간, 초 개수, 받침에 쓸 문구를 카톡으로 보내 주세요. 일정을 확인한 뒤 입금 안내를 드려요. 입금하시면 예약이 확정돼요.</p>
+  <p class="note">화요일부터 일요일까지 오전 11시~오후 7시에 찾으실 수 있어요.</p>
  </div>
 </div></section>
+<section class="order">
+ <div><h2>주문부터 수령까지</h2><ol>
+  <li>케이크와 문구 옵션을 고르세요.</li>
+  <li>카톡으로 수령 날짜와 시간, 초 개수, 문구를 보내 주세요.</li>
+  <li>일정을 확인한 뒤 입금 방법을 알려 드려요. 입금하시면 예약이 확정돼요.</li>
+ </ol></div>
+ <div>
+  <details open><summary>월요일에도 케이크를 찾을 수 있나요?</summary><p>월요일은 쉬어요. 주말에는 저녁 7시에 문을 닫으니 그 전에 들러 주세요.</p></details>
+  <details><summary>문구는 어디에 써 주시나요?</summary><p>케이크 받침에 적어 드려요. 문구를 추가하면 크기와 관계없이 3,000원이 더해져요.</p></details>
+  <details><summary>저녁 할인은 언제부터인가요?</summary><p>오후 6시부터 진열대에 남은 빵을 20% 할인해요. 케이크는 원래 가격으로 판매해요.</p></details>
+ </div>
+</section>
 <section id="visit" class="wrap">
  <div>
   <h2>오시는 길</h2>
   <p>느티마을 골목길 12, 1층<br>가게 앞에 두 대까지 주차할 수 있어요.</p>
   <p>느티역 3번 출구에서 걸어서 4분이에요.<br>큰길을 따라 걷다가 꽃집 옆 골목으로 들어오세요.</p>
+  <div class="path">느티역 3번 출구<i></i>꽃집<i></i>밀과 오븐</div>
   <button data-kind="map">네이버 지도로 길찾기 ↗</button>
  </div>
  <div class="hours">
-  <p><b>화 – 금</b>08:00 – 20:00</p>
-  <p><b>토 · 일</b>09:00 – 19:00</p>
+  <p><b>화 ~ 금</b>08:00 ~ 20:00</p>
+  <p><b>토 · 일</b>09:00 ~ 19:00</p>
   <p><b>월요일</b>정기 휴무</p>
-  <p><b>케이크 수령</b>화 – 일 &nbsp; 11:00 – 19:00</p>
+  <p><b>케이크 수령</b>화 ~ 일 &nbsp; 11:00 ~ 19:00</p>
  </div>
 </section>
 </main>
-<footer><a href="#top">맨 위로 ↑</a><span>밀과 오븐 (견본) · 상호와 주소, 가격은 예시입니다<br>느티마을 골목길 12, 1층 · 010-0000-0000 · 사진 Unsplash</span></footer>
+<footer><a href="index.html">견본 모음</a><a href="#top">맨 위로 ↑</a><span>밀과 오븐 (견본) · 상호와 주소, 가격은 예시입니다<br>느티마을 골목길 12, 1층 · 010-0000-0000 · 사진 Unsplash</span></footer>
 <div class="bar"><button data-kind="tel">전화</button><button data-kind="map">길찾기</button><a href="#cake">케이크 예약</a></div>
 <dialog aria-labelledby="title"><strong id="title"></strong><p></p><button class="action">닫기</button></dialog>
 <script>
@@ -203,6 +238,8 @@ const modal = document.querySelector('dialog');
 function calculate() {
   const cake = choices.querySelector('input[type=radio]:checked');
   const price = Number(cake.value) + (letter.checked ? Number(letter.value) : 0);
+  const size = cake.nextElementSibling.textContent.split(' ').pop();
+  document.querySelector('#options').textContent = size + (letter.checked ? ' + 문구' : '');
   total.value = price.toLocaleString('ko-KR') + '원';
   return cake.nextElementSibling.textContent + (letter.checked ? ' + 문구' : '') + ' · ' + total.value;
 }
