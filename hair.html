@@ -26,17 +26,20 @@ nav a,.more{padding:10px 0}
 .logo{margin-right:auto;font:700 31px/1 'Noto Serif KR',serif;letter-spacing:-.09em;gap:9px}
 .logo svg{width:43px}
 .book{gap:12px;background:#191917;color:#fff;padding:12px 22px;font-weight:500;justify-content:center}
-.book:hover,.jump:hover{background:#42423f}
+.book:hover{background:#42423f}
+.jump:hover{color:#545452}
 .more{gap:10px;width:fit-content;text-decoration:underline;text-underline-offset:6px;font-weight:500}
 .more:after,.book:after{content:"↗";font:1.3em/1 Arial}
 nav a:not(.logo,.book):hover,.more:hover{color:#666}
-.hero{display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:35px;margin-top:46px}
-h1{font-size:clamp(40px,5.9vw,92px);line-height:1.3;font-weight:500;letter-spacing:-.083em}
-.jump{display:flex;align-items:center;gap:30px;background:#191917;color:white;padding:18px 26px;font-size:18px;font-weight:500}
+.hero{display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:32px;margin-top:40px}
+h1{font:700 clamp(36px,4.8vw,74px)/1.35 "Noto Serif KR",serif;letter-spacing:-.065em}
+.jump{display:flex;align-items:center;gap:24px;border-bottom:1px solid;padding:12px 0;font-size:18px;font-weight:500}
 .jump svg{width:20px}
-.cover{grid-column:1/-1;height:clamp(320px,52vh,650px);filter:grayscale(1);object-position:50% 62%}
-.intro{grid-column:1/-1;margin-top:-15px;font-size:17px}
-.intro span{font-size:15px;color:#5f5f59}
+.cover{display:grid;grid-template-columns:1fr 2fr;gap:12px;grid-column:1/-1}
+.cover img{height:clamp(340px,50vh,600px);object-position:50% 56%;filter:grayscale(1)}
+.cover img+img{object-position:50% 46%}
+.intro{grid-column:1/-1;margin-top:-12px;font-size:16px;gap:24px}
+.intro span{flex:none;font-size:15px;color:#5f5f59}
 section{margin-top:clamp(90px,9vw,146px)}
 h2{font-size:clamp(30px,3vw,48px);line-height:1.32;letter-spacing:-.075em;font-weight:500}
 .heading{margin-bottom:32px;gap:10px}
@@ -44,8 +47,8 @@ h2{font-size:clamp(30px,3vw,48px);line-height:1.32;letter-spacing:-.075em;font-w
 .shot{position:relative}
 .shot img{position:absolute;height:100%;filter:grayscale(1);object-position:50% 60%}
 .tabs{border-bottom:1px solid #bbb}
-.tab{flex:1;font-size:21px;padding:11px 0 16px;color:#72726d;position:relative}
-.tab[aria-selected=true]{font-weight:700;color:#141412}
+.tab{flex:1;font-size:21px;padding:11px 0 16px;color:#62625d;position:relative}
+.tab[aria-selected=true]{font-weight:700;color:#141412;background:#efefec}
 .tab[aria-selected=true]:after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:currentColor}
 .plist{display:grid}
 [hidden],.plist[hidden]{display:none}
@@ -68,36 +71,38 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:7px 28px}
 .address{padding-top:17px;border-top:1px solid #ccc}
 footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:13px;color:#676762;gap:12px}
 .bar{display:none}
-.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:14px 20px;text-align:center;font-size:14px;background:#272724;color:white;pointer-events:none;box-shadow:0 3px 18px #0002}
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:14px 20px;text-align:center;font-size:14px;background:#272724;color:white;pointer-events:none}
 .toast:empty{display:none}
 @media(max-width:1000px){
  nav{gap:22px}
  .hero{margin-top:34px;row-gap:27px}
- .jump{font-size:16px;gap:15px;padding:14px 18px}
+ .jump{font-size:16px;gap:16px;padding:12px 0}
  .intro{font-size:15px}
  .intro span{font-size:13px}
+ .intro{display:block}.intro span{display:block;margin-top:4px}
  .price-grid{grid-template-columns:36% 1fr;gap:5%}
  #info{grid-template-columns:32% 1fr;align-items:start;gap:30px}
  #info img{grid-column:1;grid-row:1/3;aspect-ratio:2/3}
 }
 @media(max-width:760px){
  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
- .demo{font-size:clamp(10px,2.82vw,12px);padding:8px 4px}
+ .demo{font-size:12px;padding:8px 4px}
  nav{height:64px;font-size:13px;gap:4vw}
  nav .book{display:none}
  .logo{font-size:23px;gap:5px}
  .logo svg{width:30px}
  .hero{grid-template-columns:100%;row-gap:18px;margin-top:30px}
- h1{font-size:8.5vw;letter-spacing:-.085em}
- .cover{height:clamp(150px,min(40svh,100svh - 350px - 20vw),76vw);object-position:55% 70%}
- .intro{margin:0;display:block;font-size:clamp(14px,3.8vw,17px)}
- .intro span{display:block;margin-top:3px}
- .jump{grid-row:4;justify-content:space-between;padding:14px 20px}
+ h1{font-size:8vw;letter-spacing:-.085em}
+ .cover{grid-template-columns:36% 1fr;gap:6px}
+ .cover img{height:clamp(200px,32svh,70vw)}
+ .intro{margin:0;font-size:clamp(14px,3.8vw,17px)}
+ .jump{grid-row:4;justify-content:space-between;padding:12px 0}
  section{margin-top:72px}
  .heading{margin-bottom:20px}
  .heading .more{font-size:13px;gap:5px}
  .price-grid{display:block}
  .shot img{height:clamp(100px,18svh,165px);position:static;object-position:50% 65%}
+ .shot img[src$="wave.jpg"]{object-position:50% 47%}
  .shot img[src$="roots.jpg"]{object-position:50% 35%}
  .tabs{margin-top:8px}
  .tab{font-size:17px;padding:10px 0}
@@ -117,27 +122,26 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
  .location{grid-column:1/-1;border-top:1px solid #ccc;padding-top:25px}
  .address{padding-top:8px;border:0}
  footer a{white-space:nowrap;padding:12px 0} footer{font-size:12px;margin-top:40px;padding:20px 0}
- .bar{position:fixed;inset:auto 0 0;display:flex;background:#fff;padding:9px 5% calc(9px + env(safe-area-inset-bottom));box-shadow:0 -1px 0 #0002;gap:8px}
- .bar button{height:48px;border:1px solid;font-weight:500;font-size:15px}
- .bar button:first-child{flex:1}
- .bar .book{flex:1.45;border-color:#191917;padding:0}
+ .bar{position:fixed;inset:auto 0 0;display:flex;background:#fff;padding:9px 5% calc(9px + env(safe-area-inset-bottom));border-top:1px solid #ddd;gap:4px}
+ .bar button{height:48px;border:1px solid;font-weight:500;flex:1;font-size:clamp(13px,3.8vw,15px)}
+ .bar .book:after{display:none}
+ .bar .book{flex:1.6;gap:4px;border-color:#191917;padding:0}
  .toast{bottom:calc(80px + env(safe-area-inset-bottom))}
 }
 @media(max-width:380px),(max-height:650px) and (max-width:760px){
- .cover{height:clamp(110px,calc(100svh - 354px - 12vw),65vw)}
+ .cover img{height:clamp(140px,calc(100svh - 402px - 12vw),62vw)}
  .hero{row-gap:14px;margin-top:22px}
- .jump{padding:12px 15px}
  nav{gap:3.3vw}
 }
 @media(max-height:650px) and (min-width:761px){
- .cover{height:44vh}
+ .cover img{height:44vh}
  .hero{margin-top:24px;row-gap:22px}
  nav{height:70px}
 }
 </style>
 </head>
 <body id="top">
-<div class="demo">견본 페이지 · 실제 미용실이 아니에요. 이름·가격·주소는 모두 예시입니다.</div>
+<div class="demo">제작 견본 · 예약과 상담은 연결되지 않습니다</div>
 <div class="wrap">
 <nav aria-label="주요 메뉴">
   <a class="logo" href="#top"><svg viewBox="0 0 46 40" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M1 24C28 24 15 3 44 3M1 30C30 30 16 11 44 9M1 36C34 36 20 16 44 15"/></svg>결 헤어</a>
@@ -147,9 +151,9 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
 <main>
 <header class="hero">
   <h1>한 번에 한 분만 모십니다</h1>
-  <a class="jump" href="#price">시술·가격 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 1v21M3 13l9 9 9-9"/></svg></a>
-  <img class="cover" src="img/hair-chair.jpg" alt="창가에 놓인 검은 미용 의자 한 개와 이동식 도구대" fetchpriority="high">
-  <div class="intro"><p>상담부터 마지막 드라이까지 원장이 직접 맡아요.</p><span>예시역 1번 출구 앞 2층　·　월요일 휴무</span></div>
+  <a class="jump" href="#price">가격과 소요 시간<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 1v21M3 13l9 9 9-9"/></svg></a>
+  <div class="cover"><img src="img/hair-curl.jpg" alt="아이론으로 머리 끝을 말아 주는 손"><img src="img/hair-chair.jpg" alt="창가에 놓인 검은 미용 의자 한 개와 이동식 도구대" fetchpriority="high"></div>
+  <div class="intro"><p>상담부터 샴푸, 드라이까지 원장이 직접 맡아요.</p><span>버들역 1번 출구 · 월요일 휴무</span></div>
 </header>
 <section id="price">
   <div class="heading"><h2>시술과 가격</h2><button class="more" data-link="naver">네이버에서 빈 시간 확인</button></div>
@@ -169,7 +173,7 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
       </div>
       <div class="plist" id="perm" role="tabpanel" aria-labelledby="t-perm" tabindex="0" hidden>
         <div class="pitem"><b>볼륨 매직</b><span class="won" data-base="120000" aria-live="polite">120,000원</span><span>어깨 아래 2만 원 추가</span><span class="time">2시간 30분</span></div>
-        <div class="pitem"><b>세팅펌</b><span class="won">130,000원</span><span>커트 포함</span><span class="time">3시간</span></div>
+        <div class="pitem"><b>세팅펌</b><span class="won">130,000원</span><span>굵은 웨이브 · 커트 포함</span><span class="time">3시간</span></div>
         <div class="pitem"><b>남성 펌</b><span class="won">60,000원</span><span>커트 포함</span><span class="time">1시간 30분</span></div>
         <div class="pitem"><b>다운펌</b><span class="won">25,000원</span><span>뜨는 옆머리 정리</span><span class="time">40분</span></div>
       </div>
@@ -187,7 +191,7 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
   </div>
 </section>
 <section id="styles">
-  <div class="heading"><h2>스타일 기록</h2><button class="more" data-link="instagram">인스타그램 @gyeol.hair</button></div>
+  <div class="heading"><h2>스타일 기록</h2><button class="more" data-link="instagram">인스타그램에서 보기</button></div>
   <div class="gallery">
     <figure><img src="img/hair-straight.jpg" alt="끝선을 일자로 다듬은 갈색 단발 뒷모습"><figcaption>턱선 단발</figcaption></figure>
     <figure><img src="img/hair-waves.jpg" alt="긴 머리에 굵은 웨이브를 넣은 뒷모습"><figcaption>긴 머리 웨이브펌</figcaption></figure>
@@ -206,23 +210,23 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
   <div class="location">
     <h2>영업시간과 위치</h2>
     <dl><dt>화 – 토</dt><dd>10:00 – 20:00</dd><dt>일요일</dt><dd>11:00 – 17:00</dd><dt>월요일</dt><dd>정기 휴무</dd></dl>
-    <p class="address">예시시 예시구 예시로 34, 2층<br>예시역 1번 출구 앞 건물입니다.<br>건물 뒤 공영주차장 1시간 지원</p>
-    <button class="more" data-link="map">네이버 지도 보기</button>
+    <p class="address">버들마을 은행나무길 34, 2층<br>버들역 1번 출구 앞 건물입니다.<br>건물 뒤 공영주차장 1시간 지원</p>
+    <button class="more" data-link="map">네이버 지도로 길찾기</button>
     <button class="more" data-link="phone">전화 010-0000-0000</button>
   </div>
 </section>
 </main>
-<footer><span>결 헤어　대표 김예시 · 사업자등록번호 000-00-00000 (견본)</span><a href="#top">맨 위로 ↑</a></footer>
+<footer><span>결 헤어 (견본) · 상호와 주소, 가격은 예시입니다 · 사진 Unsplash</span><a href="#top">맨 위로 ↑</a></footer>
 </div>
-<div class="bar"><button data-link="kakao">카톡 상담</button><button class="book" data-link="naver">네이버 예약</button></div>
+<div class="bar"><button data-link="phone">전화</button><button data-link="kakao">카톡 상담</button><button data-link="map">길찾기</button><button class="book" data-link="naver">네이버 예약</button></div>
 <div class="toast" role="status"></div>
 <script>
 const tabs = [...document.querySelectorAll('.tab')];
 const photo = document.querySelector('#pp');
 const scenes = {
   cut: [photo.getAttribute('src'), photo.alt],
-  perm: ['img/hair-rods.jpg','굵은 롤에 머리카락을 나누어 말아 놓은 모습'],
-  color: ['img/hair-roots.jpg','장갑을 낀 손으로 가르마를 나누고 뿌리에 염색약을 바르는 모습']
+  perm: ['img/hair-wave.jpg','긴 머리 중간부터 굵은 웨이브가 이어지는 펌 스타일 예시'],
+  color: ['img/hair-roots.jpg','밝은 머리에 약제를 바르고 호일로 감싸는 탈색 과정']
 };
 function selectTab(current) {
   const type = current.dataset.t;
