@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>숨 필라테스 | 첫 체험과 수업 시간표 · 견본</title>
 <meta name="description" content="숨 필라테스의 요일별 시간표와 첫 체험 신청을 살펴보는 견본입니다.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" rel="stylesheet">
 <style>
+@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format("woff");font-weight:700;font-display:swap}
+
 :root{--ink:#203932;--green:#32634f;--light:#eaf1e9;--muted:#586b61;--line:#dbe2d9;--ivory:#fcfcf8}
 *{box-sizing:border-box}
 html{-webkit-tap-highlight-color:transparent;scroll-padding-top:20px}
-body{margin:0;background:var(--ivory);color:var(--ink);font:500 16px/1.6 "Gothic A1","Malgun Gothic",sans-serif;letter-spacing:-.035em;word-break:keep-all}
+body{margin:0;background:var(--ivory);color:var(--ink);font:500 16px/1.6 Pretendard,sans-serif;letter-spacing:-.035em;word-break:keep-all}
 h1,h2,h3,p,figure,dl,dd{margin:0}
 a,button,input{color:inherit;font:inherit;letter-spacing:inherit}
 a{text-decoration:none}
@@ -28,7 +29,7 @@ header,nav,.brand,.ask,.flex,.primary,.route,.place{display:flex;align-items:cen
 header,.flex{justify-content:space-between}
 header{height:86px}
 .brand{gap:11px;font-size:19px;font-weight:800;letter-spacing:.01em}
-.brand b{font-weight:800;letter-spacing:-.09em;font-size:36px;line-height:1;color:var(--green)}
+.brand b{font-family:"Gmarket Sans",sans-serif;font-weight:700;letter-spacing:-.09em;font-size:36px;line-height:1;color:var(--green)}
 nav{gap:36px;font-weight:700;font-size:15px}
 nav a{padding:10px 0}
 .ask,.route{border:1px solid #a4baaa;gap:8px;justify-content:center;padding:11px 18px;font-weight:700;font-size:14px;border-radius:3px}
@@ -40,7 +41,7 @@ nav a{padding:10px 0}
 .studio p{margin-top:8px;color:#445d4d;font-size:17px}
 .panel{padding:8px 0}
 .kicker{font-size:14px;font-weight:800;color:var(--green);margin-bottom:6px;letter-spacing:.02em}
-h1,h2{font-weight:800;font-size:clamp(28px,3vw,38px);letter-spacing:-.063em;line-height:1.32}
+h1,h2{font-family:"Gmarket Sans",sans-serif;font-weight:700;font-size:clamp(28px,3vw,38px);letter-spacing:-.063em;line-height:1.32}
 h1{color:#224d3d;font-size:clamp(24px,2.8vw,36px)}
 p{color:var(--muted)}
 .benefit{margin-top:7px;font-size:15px}
@@ -50,7 +51,7 @@ p{color:var(--muted)}
 .days [aria-pressed=true],.primary{color:white;background:var(--green);border-color:var(--green)}
 #times{margin:16px 0 20px}
 .slot{display:grid;grid-template-columns:1.05fr 2fr auto;align-items:center;text-align:left;width:100%;height:53px;padding:0 16px;border-bottom:1px solid #becfc2}
-.slot strong{font:600 18px Arial;letter-spacing:.01em}
+.slot strong{font:600 18px Pretendard,sans-serif;letter-spacing:.01em}
 .slot[aria-pressed=true]{background:#fff;border-color:#6e927a;color:#254f3d;font-weight:700}
 .slot:disabled{color:#5d6c63}
 .slot small{font-size:13px}
@@ -76,7 +77,7 @@ h3{font-size:20px;font-weight:800}
 details{padding:18px 0}
 summary{list-style:none;display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:18px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font:24px Arial;color:var(--green)}
+summary:after{content:"+";font:24px Pretendard,sans-serif;color:var(--green)}
 details[open] summary:after{content:"−"}
 details p{padding:10px 24px 0 0}
 .visit{display:grid;grid-template-columns:46% 1fr;gap:6%;padding:72px 0}
@@ -93,7 +94,7 @@ dialog h2{font-size:24px}
 dialog p{margin:16px 0}
 dialog label{display:block;font-size:14px;font-weight:700;margin:15px 0}
 input{display:block;width:100%;border:1px solid #aabbaa;border-radius:3px;padding:10px 12px;font-size:16px;margin-top:4px}
-.close{font:28px Arial;width:40px;height:40px}
+.close{font:28px Pretendard,sans-serif;width:40px;height:40px}
 #choice{background:var(--light);padding:12px;border-radius:3px;text-align:center}
 #notice{font-size:14px}
 body:has(dialog[open]){overflow:hidden}

@@ -5,13 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>밀과 오븐 | 빵 나오는 시간과 케이크 예약 · 견본</title>
 <meta name="description" content="동네 빵집 밀과 오븐의 빵 시간표와 케이크 예약 견본 페이지입니다.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" rel="stylesheet">
 <style>
+@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Gmarket Sans";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"S-Core Dream";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-4Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"S-Core Dream";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-5Medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"S-Core Dream";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-6Bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"SB Aggro";src:url(https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroM.woff) format("woff");font-weight:400;font-display:swap}
+
 *{box-sizing:border-box}
 html{--menu:72px;scroll-padding-top:var(--menu);-webkit-tap-highlight-color:transparent;scroll-padding-bottom:84px}
-body{--red:#943c25;--line:#d8c7ac;--paper:#fff9ec;--serif:"Gowun Batang",Batang,serif;margin:0;background:var(--paper);color:#432a1d;font:16px/1.65 "Noto Sans KR",sans-serif;word-break:keep-all;letter-spacing:-.025em}
+body{--red:#943c25;--line:#d8c7ac;--paper:#fff9ec;--serif:"Gmarket Sans",sans-serif;margin:0;background:var(--paper);color:#432a1d;font:16px/1.65 "S-Core Dream",sans-serif;word-break:keep-all;letter-spacing:-.025em}
 h1,h2,p,figure,dl,dd{margin:0}
 h1,h2,nav,.jump,.sum,dt{font-family:var(--serif);font-weight:bold}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
@@ -35,14 +40,14 @@ h1{font-size:clamp(48px,5vw,78px);font-weight:400;line-height:1.3;letter-spacing
 .jump span{margin-right:.25em}.jump:after{content:"↓";margin-left:16px}
 .wrap{display:grid;grid-template-columns:43% 1fr;gap:8%;padding:76px 0;align-items:center}
 h2{font-size:clamp(32px,3vw,46px);letter-spacing:-.055em;line-height:1.3;margin-bottom:14px}
-.hand{font:26px/1.2 "Nanum Pen Script",var(--serif);color:var(--red)}
+.hand{font:26px/1.2 "SB Aggro",sans-serif;color:var(--red)}
 #oven figure img{aspect-ratio:1/1.04;object-fit:cover;object-position:34%}
 figcaption{margin-top:12px;text-align:center}
 dl,.choices{margin-top:25px;border-block:3px double #8c664c}
 .batch{display:grid;grid-template-columns:27% 1fr;align-items:baseline;padding:13px 0}
 .batch+.batch{border-top:1px dashed var(--line)}
-dt{font:500 22px "Noto Sans KR",sans-serif;color:var(--red);line-height:1.3;font-variant-numeric:tabular-nums}
-dt span{display:block;font:500 14px/1.8 "Noto Sans KR",sans-serif}
+dt{font:500 22px "S-Core Dream",sans-serif;color:var(--red);line-height:1.3;font-variant-numeric:tabular-nums}
+dt span{display:block;font:500 14px/1.8 "S-Core Dream",sans-serif}
 dd p,.choices label,.sum{display:flex;gap:8px;align-items:center}
 dd p+p{margin-top:4px}
 dd p:after{content:"";flex:auto;border-bottom:1px dotted var(--line);margin-top:7px}
@@ -55,7 +60,7 @@ dd span{order:1;white-space:nowrap}
 .choices label{min-height:51px;cursor:pointer;padding:8px 6px}
 .choices label+label{border-top:1px solid #dec8b6}
 .choices label:has(:checked){color:#852f1d;background:#fffaed;font-weight:700}
-input{accent-color:var(--red);width:18px;height:18px;margin:0 4px 0 0}
+input{accent-color:var(--red);width:18px;height:18px;margin:0 4px 0 0;font-family:inherit}
 .choices b{margin-left:auto;font-weight:500}
 .sum{justify-content:space-between;font-size:20px;margin:16px 0}
 output{color:var(--red);font-size:26px}
@@ -103,7 +108,7 @@ h1{font-size:clamp(34px,9.5vw,48px)}
 #cake img{aspect-ratio:1.36;object-position:50% 48%}
 #cake .wrap{gap:24px}
 #cake figcaption,figcaption{margin-top:10px}
-.hand{font-size:23px}
+.hand{font-size:clamp(16px,5vw,20px)}
 .batch{grid-template-columns:26% 1fr}
 dt{font-size:18px}
 dt span{font-size:12px}
