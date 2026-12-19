@@ -6,45 +6,45 @@
 <title>밀과 오븐 | 빵 나오는 시간과 케이크 예약 · 견본</title>
 <meta name="description" content="동네 빵집 밀과 오븐의 빵 시간표와 케이크 예약 견본 페이지입니다.">
 <style>
-@font-face{font-family:"MaruBuri";src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"SUIT";src:url(https://cdn.jsdelivr.net/gh/sunn-us/SUIT@2.0.3/fonts/variable/woff2/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Pretendard Variable";src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/woff2/PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
 *{box-sizing:border-box}
 html{--menu:72px;scroll-padding-top:var(--menu);-webkit-tap-highlight-color:transparent;scroll-padding-bottom:84px}
-body{--red:#943c25;--line:#d8c7ac;--paper:#fff9ec;--serif:MaruBuri,serif;margin:0;background:var(--paper);color:#432a1d;font:16px/1.65 SUIT,sans-serif;word-break:keep-all;letter-spacing:-.025em}
+body{--red:#943c25;--line:#d8c7ac;--paper:#fff9ec;margin:0;background:var(--paper);color:#432a1d;font:16px/1.6 "Pretendard Variable",sans-serif;word-break:keep-all;letter-spacing:-.025em}
 h1,h2,p,figure,dl,dd{margin:0}
-h1,h2,.brand,.jump,.sum{font-family:var(--serif);font-weight:bold}
+h1,h2,.brand,.sum{font-weight:700}
+.jump{font-weight:600}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
-button{font:inherit;background:none;border:0;padding:0}
+button{font:inherit;letter-spacing:inherit;background:none;border:0;padding:0}
 a:hover,button:hover{text-decoration:underline;text-underline-offset:5px}
 img{display:block;width:100%;height:auto}
 .demo{text-align:center;font-size:13px;background:#f5e9d2;padding:6px 10px}
 nav,.wrap,footer{width:min(1100px,88%);margin:auto}
 .menu{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:1px solid var(--line)}
-nav{font-weight:650;display:flex;gap:40px;align-items:center;font-size:18px;height:var(--menu)}
+nav{font-weight:500;display:flex;gap:40px;align-items:center;font-size:16px;height:var(--menu)}
 nav .brand{margin-right:auto;font-size:22px;color:var(--red)}
 nav a{padding-block:10px}
 header{display:grid;grid-template-columns:46% 54%;align-items:center;background:#28170f;color:var(--paper)}
 header>img{grid-column:2;grid-row:1;height:clamp(420px,39vw,600px);object-fit:cover;object-position:50% 77%}
 .sign{grid-area:1/1;padding:40px 8px 40px min(16vw,max(6vw,50vw - 550px))}
-h1{font-size:clamp(48px,5vw,78px);font-weight:700;line-height:1.3;letter-spacing:-.055em}
+h1{font-size:clamp(48px,5vw,78px);font-weight:800;line-height:1.2;letter-spacing:-.04em}
 .sign p{margin:16px 0 28px;font-size:clamp(17px,1.45vw,21px)}
 .sign small{display:block;margin-top:4px;color:#efd0ab;font-size:16px}
-.sign address{font:600 15px SUIT,sans-serif;color:#efd0ab;margin-bottom:14px}
+.sign address{font:600 15px "Pretendard Variable",sans-serif;color:#efd0ab;margin-bottom:14px}
 .jump{display:inline-flex;align-items:center;gap:0;border-bottom:1px solid;padding:8px 0;font-size:18px}
 .jump:hover{text-decoration:none;color:#efd0ab}
 .jump span{margin-right:.25em}.jump:after{content:"↓";margin-left:16px}
 .wrap{display:grid;grid-template-columns:43% 1fr;gap:8%;padding:76px 0;align-items:center}
-h2{font-size:clamp(32px,3vw,46px);letter-spacing:-.055em;line-height:1.3;margin-bottom:14px}
-.hand{font:700 23px/1.2 var(--serif);color:var(--red)}
+h2{font-size:clamp(26px,2.7vw,38px);letter-spacing:-.035em;line-height:1.3;margin-bottom:10px}
 #oven figure img{aspect-ratio:1/1.04;object-fit:cover;object-position:34%}
-figcaption{margin-top:12px;text-align:center}
-dl,.choices{margin-top:25px;border-block:3px double #8c664c}
+figcaption{margin-top:12px;color:#74523f;font-size:15px;line-height:1.5}
+figcaption b{color:#432a1d;font-weight:600;margin-right:10px}
+dl,.choices{margin-top:22px;border-block:1px solid #8c664c}
 .batch{display:grid;grid-template-columns:27% 1fr;align-items:baseline;padding:13px 0}
 .batch+.batch{border-top:1px dashed var(--line)}
-dt{font:500 22px SUIT,sans-serif;color:var(--red);line-height:1.3;font-variant-numeric:tabular-nums}
-dt span{display:block;font:500 14px/1.8 SUIT,sans-serif}
-dd p,.choices label,.sum{display:flex;gap:8px;align-items:center}
+dt{font:500 22px "Pretendard Variable",sans-serif;color:var(--red);line-height:1.3}
+dt span{display:block;font:500 14px/1.8 "Pretendard Variable",sans-serif}
+dd p,.choices label{display:flex;gap:8px;align-items:center}
 dd p+p{margin-top:4px}
 dd p:after{content:"";flex:auto;border-bottom:1px dotted var(--line);margin-top:7px}
 dd span{order:1;white-space:nowrap}
@@ -71,11 +71,13 @@ details p{padding-bottom:14px}
 .choices label+label{border-top:1px solid #dec8b6}
 .choices label:has(:checked){color:#852f1d;background:#fffaed;font-weight:700}
 input{accent-color:var(--red);width:18px;height:18px;margin:0 4px 0 0;font-family:inherit}
+dd span,.choices b,output,dt{font-variant-numeric:tabular-nums;letter-spacing:-.015em;white-space:nowrap}
 .choices b{margin-left:auto;font-weight:500}
-.sum{justify-content:space-between;font-size:20px;margin:16px 0}
-.sum small{font:650 14px SUIT,sans-serif;margin-right:auto;color:#74523f}
-output{color:var(--red);font-size:26px}
-.action{display:block;width:100%;background:var(--red);color:white;font-weight:500;padding:14px;border-radius:3px}
+.choices label:has(:checked) b{font-weight:700}
+.sum{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;font-size:17px;margin:16px 0}
+.sum small{grid-row:2;font-weight:400;font-size:14px;color:#74523f}
+output{grid-area:1/2/3/3;color:var(--red);font-size:24px}
+.action{display:block;width:100%;background:var(--red);color:white;font-weight:600;padding:14px;border-radius:3px}
 .call{display:block;margin:10px auto 0;padding:8px}
 #visit{border-bottom:3px double var(--line);padding:66px 0}
 #visit p+p{margin-top:10px}
@@ -87,7 +89,7 @@ footer a{float:right;line-height:24px;padding:10px 12px}
 .bar{display:none}
 dialog{width:min(385px,90%);background:var(--paper);border:none;color:inherit;padding:26px}
 dialog::backdrop{background:#28160996}
-dialog strong{font:700 25px var(--serif)}
+dialog strong{font-size:22px;font-weight:700}
 dialog p{margin:15px 0;white-space:pre-line}
 @media(max-width:940px){
 .wrap,#cake .wrap{grid-template-columns:39% 1fr;gap:5%}
@@ -124,8 +126,7 @@ h1{font-size:clamp(34px,9.5vw,48px)}
 #oven figure img,#cake img{aspect-ratio:1.55;border-radius:2px}
 #cake img{aspect-ratio:1.36;object-position:50% 48%}
 #cake .wrap{gap:24px}
-#cake figcaption,figcaption{margin-top:10px}
-.hand{font-size:clamp(16px,5vw,20px)}
+figcaption{margin-top:8px;font-size:14px}
 .batch{grid-template-columns:26% 1fr}
 dt{font-size:18px}
 dt span{font-size:12px}
@@ -140,7 +141,7 @@ footer a+span{display:block}
 .bar>*{flex:1;text-align:center;line-height:59px;font-size:15px}
 .bar a{flex:1.5;background:var(--red);color:white}
 }
-@media(max-width:360px){.sign small{margin-left:8px}.jump{font-size:14px}.sign p{font-size:15px}.choices label{font-size:14px}dd p{font-size:13px}}
+@media(max-width:360px){.sign small{margin-left:8px}.jump{font-size:14px}.sign p{font-size:15px}.sum{font-size:16px}.sum small{font-size:13px}output{font-size:21px}dd p{font-size:13px}}
 </style>
 </head>
 <body id="top">
@@ -161,7 +162,7 @@ footer a+span{display:block}
 <section class="wrap" id="oven">
  <figure>
   <img src="img/bakery-shelf.jpg" width="1080" height="720" alt="한글 가격표 뒤로 단호박 크림치즈 깜파뉴와 시금치 포카치아가 놓인 진열대">
-  <figcaption class="hand">10:30 단호박 크림치즈 깜파뉴</figcaption>
+  <figcaption>아침 진열대, 가격표 옆에 갓 구운 빵이 놓여요</figcaption>
  </figure>
  <div>
   <h2>빵 나오는 시간</h2>
@@ -176,13 +177,13 @@ footer a+span{display:block}
  </div>
 </section>
 <div class="breads">
- <article><img src="img/bakery-rye.jpg" alt="덧가루를 뿌린 둥근 호밀빵"><div><time>10:30</time><b>호밀 깜파뉴 · 7,500원</b><p>단단한 껍질과 구수한 속살. 얇게 썰어 치즈와 곁들여 보세요.</p></div></article>
- <article><img src="img/bakery-loaf.jpg" alt="도톰하게 썬 식빵"><div><time>15:30</time><b>우유 식빵 · 5,500원</b><p>결이 부드러워요. 두껍게 잘라 토스트로 드셔 보세요.</p></div></article>
+ <article><img src="img/bakery-rye.jpg" alt="덧가루를 뿌린 둥근 호밀빵"><div><b>호밀 깜파뉴</b><p>단단한 껍질과 구수한 속살. 얇게 썰어 치즈와 곁들여 보세요.</p></div></article>
+ <article><img src="img/bakery-loaf.jpg" alt="도톰하게 썬 식빵"><div><b>우유 식빵</b><p>결이 부드러워요. 두껍게 잘라 토스트로 드셔 보세요.</p></div></article>
 </div>
 <section id="cake"><div class="wrap">
  <figure>
   <img src="img/bakery-candle.jpg" width="1000" height="1498" alt="나무 테이블 위에 금빛 초 하나를 꽂은 딸기 생크림 케이크">
-  <figcaption class="hand">딸기 생크림 &nbsp; 1호 15cm · 2호 18cm</figcaption>
+  <figcaption><b>딸기 생크림</b>1호 15cm · 2호 18cm</figcaption>
  </figure>
  <div>
   <h2>케이크 예약</h2>
@@ -193,7 +194,7 @@ footer a+span{display:block}
    <label><input type="radio" name="cake" value="36000"><span>얼그레이 무화과 1호</span><b>36,000원</b></label>
    <label><input type="checkbox" id="letter" value="3000">받침에 문구 추가<b>+3,000원</b></label>
   </div>
-  <div class="sum">예상 금액 <small id="options">1호</small><output>32,000원</output></div>
+  <div class="sum">예상 금액 <small id="options">딸기 생크림 1호</small><output>32,000원</output></div>
   <button class="action" data-kind="kakao">카카오톡으로 예약하기</button>
   <button class="call" data-kind="tel">전화 예약 &nbsp; 010-0000-0000</button>
   <p class="note">화요일부터 일요일까지 오전 11시~오후 7시에 찾으실 수 있어요.</p>
@@ -238,10 +239,10 @@ const modal = document.querySelector('dialog');
 function calculate() {
   const cake = choices.querySelector('input[type=radio]:checked');
   const price = Number(cake.value) + (letter.checked ? Number(letter.value) : 0);
-  const size = cake.nextElementSibling.textContent.split(' ').pop();
-  document.querySelector('#options').textContent = size + (letter.checked ? ' + 문구' : '');
+  const selection = cake.nextElementSibling.textContent + (letter.checked ? ' + 문구' : '');
+  document.querySelector('#options').textContent = selection;
   total.value = price.toLocaleString('ko-KR') + '원';
-  return cake.nextElementSibling.textContent + (letter.checked ? ' + 문구' : '') + ' · ' + total.value;
+  return selection + ' · ' + total.value;
 }
 choices.addEventListener('change', calculate);
 window.addEventListener('pageshow', calculate);

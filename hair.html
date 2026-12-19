@@ -6,11 +6,11 @@
 <title>결 헤어 — 1인 미용실 견본</title>
 <meta name="description" content="결 헤어의 시술별 가격과 소요 시간, 예약 방법을 확인하세요. 실제 매장이 아닌 견본입니다.">
 <style>
-@font-face{font-family:"SUIT";src:url(https://cdn.jsdelivr.net/gh/sunn-us/SUIT@2.0.3/fonts/variable/woff2/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@import url("https://cdn.jsdelivr.net/npm/@fontsource-variable/noto-sans-kr@5.3.2/index.css");
 
 *{box-sizing:border-box}
 html{-webkit-tap-highlight-color:transparent;scroll-padding:24px 0 95px}
-body{margin:0;font:16px/1.65 SUIT,sans-serif;letter-spacing:-.035em;color:#191917;word-break:keep-all;background:#fdfdfc}
+body{margin:0;font:16px/1.6 "Noto Sans KR Variable",sans-serif;letter-spacing:-.025em;color:#191917;word-break:keep-all;background:#fdfdfc}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 button{border:0;background:none;font:inherit;letter-spacing:inherit;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid #547896;outline-offset:3px}
@@ -20,19 +20,19 @@ h1,h2,p,figure,dl,dd{margin:0}
 .demo{text-align:center;padding:7px 12px;font-size:12px;color:#595955;background:#efefec}
 nav,.logo,.line,.intro,.heading,.bar,.more,.book,.tabs,footer{display:flex;align-items:center}
 nav,.line,.intro,.heading,footer{justify-content:space-between}
-nav{height:82px;border-bottom:1px solid;gap:3vw;font-size:15px;font-weight:500}
+nav{height:82px;border-bottom:1px solid;gap:3vw;font-size:15px;font-weight:500;white-space:nowrap}
 nav a,.more{padding:10px 0}
-.logo{margin-right:auto;font:700 31px/1 SUIT,sans-serif;letter-spacing:-.055em;gap:9px}
+.logo{margin-right:auto;font:700 31px/1 "Noto Sans KR Variable",sans-serif;letter-spacing:-.04em;gap:9px}
 .logo svg{width:43px}
 .book{gap:12px;background:#191917;color:#fff;padding:12px 22px;font-weight:500;justify-content:center}
 .book:hover{background:#42423f}
 .jump:hover{color:#545452}
 .more{gap:10px;width:fit-content;text-decoration:underline;text-underline-offset:6px;font-weight:500}
-.more:after,.book:after{content:"↗";font:1.3em/1 SUIT,sans-serif}
+.more:after,.book:after{content:"↗";font:1.3em/1 "Noto Sans KR Variable",sans-serif}
 nav a:not(.logo,.book):hover,.more:hover{color:#666}
 .hero{display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:32px;margin-top:40px}
-h1{font:520 clamp(36px,4.65vw,74px)/1.25 SUIT,sans-serif;letter-spacing:-.055em}
-.hero small{display:block;font-size:15px;font-weight:650;margin-bottom:9px;letter-spacing:.01em}
+h1{font:400 clamp(34px,4.35vw,68px)/1.3 "Noto Sans KR Variable",sans-serif;letter-spacing:-.04em}
+.hero small{display:block;font-size:15px;font-weight:600;margin-bottom:9px;letter-spacing:.01em}
 .jump{display:flex;align-items:center;gap:24px;border-bottom:1px solid;padding:12px 0;font-size:18px;font-weight:500}
 .jump svg{width:20px}
 .cover{display:grid;grid-template-columns:1fr 2fr;gap:12px;grid-column:1/-1}
@@ -41,7 +41,7 @@ h1{font:520 clamp(36px,4.65vw,74px)/1.25 SUIT,sans-serif;letter-spacing:-.055em}
 .intro{grid-column:1/-1;margin-top:-12px;font-size:16px;gap:24px}
 .intro span{flex:none;font-size:15px;color:#5f5f59}
 section{margin-top:clamp(78px,7vw,112px)}
-h2{font-size:clamp(30px,3vw,48px);line-height:1.32;letter-spacing:-.055em;font-weight:640}
+h2{font-size:clamp(25px,2.6vw,40px);line-height:1.32;letter-spacing:-.04em;font-weight:600}
 .heading{margin-bottom:32px;gap:10px}
 .price-grid{display:grid;grid-template-columns:39% 1fr;gap:6%}
 .shot{position:relative}
@@ -54,7 +54,7 @@ h2{font-size:clamp(30px,3vw,48px);line-height:1.32;letter-spacing:-.055em;font-w
 [hidden],.plist[hidden]{display:none}
 .pitem{display:grid;grid-template-columns:1fr auto;align-items:center;border-bottom:1px solid #dddeda;padding:17px 0;gap:3px 10px;font-size:14px;color:#60605c}
 .pitem b,.won{font-size:19px;color:#191917;font-weight:500}
-.won,.time{text-align:right;font-variant-numeric:tabular-nums}
+.won,.time{text-align:right;letter-spacing:-.015em;font-variant-numeric:tabular-nums}
 .note{display:flex;align-items:center;font-size:14px;min-height:58px}
 label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:44px}
 input{margin:0;accent-color:#191917;width:19px;height:19px;font-family:inherit}
@@ -70,7 +70,7 @@ input{margin:0;accent-color:#191917;width:19px;height:19px;font-family:inherit}
 .consult li{padding:5px}
 .consult li::marker{color:#666660;font-size:14px}
 details{border-bottom:1px solid #c9c9c6}
-summary{font-size:18px;font-weight:650;cursor:pointer;padding:14px 0}
+summary{font-size:18px;font-weight:600;cursor:pointer;padding:14px 0}
 details p{color:#494946;padding-bottom:16px}
 footer a{white-space:nowrap}footer span{margin-right:auto}
 #info{border-top:1px solid;padding-top:46px;display:grid;grid-template-columns:1fr 26% 1fr;gap:5%;align-items:center}
@@ -98,16 +98,17 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
 @media(max-width:760px){
  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
  .demo{font-size:12px;padding:8px 4px}
- nav{height:64px;font-size:13px;gap:4vw}
- nav .book{display:none}
+ nav{height:64px;font-size:13px;gap:3vw}
+ nav .book{padding:10px 12px;border-radius:2px}
+ nav .book:after{display:none}
  .logo{font-size:23px;gap:5px}
  .logo svg{width:30px}
  .hero small{font-size:13px;margin-bottom:5px}
  .hero{grid-template-columns:100%;row-gap:18px;margin-top:30px}
- h1{font-size:8vw;letter-spacing:-.055em}
+ h1{font-size:7.8vw}
  .cover{grid-template-columns:36% 1fr;gap:6px}
  .cover img{height:clamp(200px,32svh,70vw)}
- .intro{margin:0;font-size:clamp(14px,3.8vw,17px)}
+ .intro{margin:0;font-size:clamp(15px,3.8vw,17px)}
  .jump{grid-row:4;justify-content:space-between;padding:12px 0}
  section{margin-top:72px}
  .heading{margin-bottom:20px}
@@ -127,9 +128,9 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
  .gallery figure:last-child{margin-top:22px}
  .gallery figcaption{font-size:13px;margin-top:7px}
  .gallery b{font-size:16px}.gallery a{min-height:44px}
- .consult{display:block;padding:24px 16px;font-size:14px}
+ .consult{display:block;padding:24px 16px;font-size:15px}
  .consult ol{margin:8px 0 12px}.consult h2{font-size:24px}summary{font-size:16px}
- #info{grid-template-columns:34% 1fr;gap:32px 5%;font-size:14px;padding-top:30px}
+ #info{grid-template-columns:34% 1fr;gap:32px 5%;font-size:15px;padding-top:30px}
  #info img{grid-row:1;align-self:stretch;height:100%;min-height:220px;aspect-ratio:auto;object-position:12% 50%}
  #info h2{font-size:24px;margin-bottom:12px}
  #info p{margin:9px 0}
@@ -146,7 +147,11 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
 @media(max-width:380px),(max-height:650px) and (max-width:760px){
  .cover img{height:clamp(140px,calc(100svh - 402px - 12vw),62vw)}
  .hero{row-gap:14px;margin-top:22px}
- nav{gap:3.3vw}
+ nav{gap:2.5vw}
+ nav .book{padding:10px 12px}
+ nav .book span span{display:none}
+ .logo{font-size:20px}
+ .logo svg{width:23px}
 }
 @media(max-height:650px) and (min-width:761px){
  .cover img{height:44vh}
@@ -160,8 +165,8 @@ footer{border-top:1px solid #ccc;margin-top:76px;padding:25px 0 40px;font-size:1
 <div class="wrap">
 <nav aria-label="주요 메뉴">
   <a class="logo" href="#top"><svg viewBox="0 0 46 40" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M1 24C28 24 15 3 44 3M1 30C30 30 16 11 44 9M1 36C34 36 20 16 44 15"/></svg>결 헤어</a>
-  <a href="#price">시술·가격</a><a href="#styles">스타일</a><a href="#info">예약·위치</a>
-  <button class="book" data-link="naver">네이버 예약</button>
+  <a href="#price">시술·가격</a><a href="#styles">스타일</a><a href="#info">위치</a>
+  <button class="book" data-link="naver" aria-label="네이버 예약"><span><span>네이버 </span>예약</span></button>
 </nav>
 <main>
 <header class="hero">
