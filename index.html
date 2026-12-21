@@ -8,36 +8,45 @@
 <style>
 @font-face{font-family:"Pretendard Variable";src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/woff2/PretendardVariable.woff2) format("woff2");font-weight:100 900;font-display:swap}
 
+:root{
+  --font:"Pretendard Variable",sans-serif;
+  --ink:#212721;--paper:#faf9f5;--green:#305846;--rule:#bbbcb1;
+  --muted:#64675f;
+  --xs:4px;--s:8px;--m:16px;--l:24px;
+  --grid:32px;--content:48px;
+}
+html,body{overflow-x:clip}
+h1,h2{text-wrap:balance}
+a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+a:active{color:var(--green)}
 *{box-sizing:border-box}
-body{width:min(90%,1060px);margin:auto;color:#212721;background:#faf9f5;font:16px/1.6 "Pretendard Variable",sans-serif;letter-spacing:-.025em;word-break:keep-all}
+body{width:min(90%,1060px);margin:auto;color:var(--ink);background:var(--paper);font:16px/1.6 var(--font);letter-spacing:0;word-break:keep-all}
 h1,h2,p{margin:0}
-header{padding:42px 0 32px}
-header strong{display:block;color:#305846;font-size:15px;margin-bottom:10px}
-main{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5%}
-a{position:relative;display:block;border-block:1px solid #bbbcb1;padding:16px 0 22px;color:inherit;text-decoration:none}
-a>div{margin-top:18px}a>span{position:absolute;right:2px;bottom:18px}
-a b{display:block;color:#305846;margin-top:20px;font-size:15px}
-@media(min-width:681px){a p{min-height:4.8em}}
-h1{font-size:clamp(28px,4vw,52px);letter-spacing:-.04em;line-height:1.3}
-header p{margin-top:16px;max-width:640px}
+header{padding:var(--content) 0}
+header strong{display:block;color:var(--green);font-size:16px;margin-bottom:var(--m)}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--grid)}
+a{border-block:1px solid var(--rule);padding:var(--m) 0 var(--l);color:inherit;text-decoration:none}
+a>div{margin-top:var(--l)}
+a b{display:block;color:var(--green);margin-top:var(--l);font-size:16px}
+@media(min-width:761px){a,a>div{display:flex;flex-direction:column}a>div,a p{flex:1}}
+h1{font-size:61px;letter-spacing:-.015em;line-height:1.1}
+header p{margin-top:var(--m);max-width:640px}
 a:hover h2,a:focus-visible h2{text-decoration:underline;text-underline-offset:6px}
 img{display:block;width:100%;height:clamp(200px,22vw,298px);object-fit:cover;object-position:50% 72%}
 a:nth-child(2) img{object-position:center 45%;filter:grayscale(1)}
-h2{font-size:clamp(24px,3vw,36px);font-weight:700;letter-spacing:-.035em;margin:4px 0 8px}
-small,footer{color:#64675f;font-size:14px}
-a>span{font-size:28px}
-footer{padding:28px 0}
-@media(max-width:680px){
- header{padding:32px 0 24px}
- body{font-size:15px}
- main{display:block;border-bottom:1px solid #bbbcb1}
- a{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:14px;padding:16px 0;border-bottom:0}
- a>div{margin:0}a b{margin-top:8px;font-size:13px}
- a>span{display:none}
- h2{margin:0 0 4px}
- h2:after{content:" →";font-size:18px}
+h2{font-size:49px;line-height:1.15;font-weight:700;letter-spacing:-.015em;margin:var(--s) 0 var(--m)}
+small,footer{color:var(--muted);font-size:14px}
+
+footer{padding:var(--l) 0}
+@media(max-width:1050px){h1{font-size:49px}h2{font-size:31px}main{gap:var(--m)}}
+@media(max-width:760px){
+ header{padding:var(--grid) 0 var(--l)}
+ h1{font-size:31px}
+ main{display:block;border-bottom:1px solid var(--rule)}
+ a{display:grid;grid-template-columns:34% minmax(0,1fr);align-items:center;gap:var(--m);padding:var(--m) 0;border-bottom:0}
+ a>div{margin:0}a b{margin-top:var(--s);font-size:14px}
+ h2{font-size:25px;margin:var(--xs) 0 var(--s)}
  img{height:154px}
- small,footer{font-size:12px}
 }
 </style>
 </head>
@@ -52,21 +61,18 @@ footer{padding:28px 0}
   <img src="img/bakery-oven.jpg" alt="">
   <div><small>동네 빵집</small><h2>밀과 오븐</h2><p>첫 빵부터 오후 식빵까지, 빵 나오는 시간과 가격을 확인하세요.</p>
    <b>케이크 금액 계산하기</b></div>
-  <span aria-hidden="true">→</span>
  </a>
  <a href="hair.html">
   <img src="img/hair-chair.jpg" alt="">
   <div><small>1인 미용실</small><h2>결 헤어</h2><p>커트, 펌, 염색에 걸리는 시간과 기장별 요금을 비교해 보세요.</p>
    <b>기장별 요금 비교하기</b></div>
-  <span aria-hidden="true">→</span>
  </a>
  <a href="pilates.html">
   <img src="img/pilates-studio.jpg" alt="">
   <div><small>기구 필라테스</small><h2>숨 필라테스</h2><p>요일과 수업을 고르면 체험 신청서에 시간과 금액이 표시됩니다.</p>
    <b>체험 시간 고르기</b></div>
-  <span aria-hidden="true">→</span>
  </a>
 </main>
-<footer>원페이지공작소 · 동네 가게 제작 견본 &nbsp; / &nbsp; 사진 Unsplash</footer>
+<footer>원페이지공작소, 동네 가게 제작 견본 &nbsp; / &nbsp; 사진 Unsplash</footer>
 </body>
 </html>
