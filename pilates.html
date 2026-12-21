@@ -95,7 +95,8 @@ dd{color:var(--muted)}
 .visit img{height:318px;object-position:center 63%}
 .routes{display:flex;gap:8px;flex-wrap:wrap}
 footer{background:#e7ede2;color:#506359;font-size:13px;padding:32px 0}
-footer a{text-decoration:underline;text-underline-offset:4px;padding:12px 0}
+footer a,footer .sns{text-decoration:underline;text-underline-offset:4px;padding:12px 0}
+footer .sns{background:none;border:0;font:inherit;color:inherit;cursor:pointer}
 dialog{border:0;border-radius:3px;color:inherit;width:min(430px,94vw);padding:28px;max-height:94dvh}
 dialog::backdrop{background:#13291fb0}
 dialog h2{font-size:24px}
@@ -258,7 +259,7 @@ header{height:60px}.booking{padding:16px 0 25px}
 </section>
 </main>
 <footer><div class="wrap flex">
-<div>숨 필라테스 (견본) · 대표 이봄 · 010-0000-0000<br>상호와 주소, 가격은 예시입니다 · 사진 Unsplash</div>
+<div>숨 필라테스 (견본) · 대표 이봄 · <span style="white-space:nowrap">사업자등록번호 000-00-00000</span><br>010-0000-0000<br><button class="sns" data-info="insta">인스타그램에서 수업 모습 보기</button><br>상호와 주소, 가격은 예시입니다 · 사진 Unsplash</div>
 <a href="index.html">견본 모음</a>　<a href="#booking">체험 시간표로 돌아가기 ↑</a>
 </div></footer>
 <div class="bar"><button data-info="tel">전화</button><button data-info="map">길찾기</button><a href="#booking">체험 시간표 ↑</a></div>
@@ -353,6 +354,8 @@ $('.closeInfo').onclick = ()=>info.close();
 for(const button of document.querySelectorAll('[data-info]')){
   button.onclick = ()=>button.dataset.info==='tel'
     ? showInfo('전화 문의','견본입니다. 실제 페이지에서는 스튜디오로 전화할 수 있어요.')
+    : button.dataset.info==='insta'
+    ? showInfo('인스타그램','견본입니다. 실제 페이지에서는 수업 모습과 이번 달 체험 일정이 올라오는 스튜디오 인스타그램이 열립니다.')
     : button.dataset.info==='map'
     ? showInfo('네이버 지도','견본입니다. 실제 페이지에서는 네이버 지도에 숨 필라테스 위치가 표시됩니다.')
     : showInfo('체험 가능 시간 문의','견본입니다. 실제 페이지에서는 숨 필라테스 카카오톡 상담창이 열립니다.');
